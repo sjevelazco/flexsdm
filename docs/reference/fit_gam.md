@@ -268,7 +268,7 @@ require(mgcv)
 #> The following object is masked from ‘package:dplyr’:
 #> 
 #>     collapse
-#> This is mgcv 1.9-4. For overview type '?mgcv'.
+#> This is mgcv 1.9-5. For overview type '?mgcv'.
 gam_t2 <- fit_gam(
   data = abies2,
   response = "pr_ab",

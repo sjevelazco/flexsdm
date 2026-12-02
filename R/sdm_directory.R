@@ -148,12 +148,10 @@ sdm_directory <-
     }
 
     # Helper function to create Algorithm/Ensemble structures efficiently
-    create_structure <- function(
-      parent_dirs,
-      type_name,
-      items,
-      threshold_flag
-    ) {
+    create_structure <- function(parent_dirs,
+                                 type_name,
+                                 items,
+                                 threshold_flag) {
       if (is.null(items)) {
         return()
       }
