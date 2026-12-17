@@ -71,7 +71,8 @@ continuous or continuous and binary predictions for one or more thresholds</p>
 <span>  con_thr <span class="op">=</span> <span class="cn">FALSE</span>,</span>
 <span>  predict_area <span class="op">=</span> <span class="cn">NULL</span>,</span>
 <span>  clamp <span class="op">=</span> <span class="cn">TRUE</span>,</span>
-<span>  pred_type <span class="op">=</span> <span class="st">"cloglog"</span></span>
+<span>  pred_type <span class="op">=</span> <span class="st">"cloglog"</span>,</span>
+<span>  n_cores <span class="op">=</span> <span class="fl">1</span></span>
 <span><span class="op">)</span></span></code></pre></div>
     </div>
 
@@ -130,6 +131,15 @@ seen during model training. Only valid for Maxent model (see tune_mx and fit_mx)
 <dd><p>character. Type of response required available "link", "exponential",
 "cloglog" and "logistic". Only valid for Maxent model (see tune_mx and fit_mx).
 Default "cloglog".</p></dd>
+
+
+<dt id="arg-n-cores">n_cores<a class="anchor" aria-label="anchor" href="#arg-n-cores"></a></dt>
+<dd><p>integer. Number of cores used to predict models in parallel. When n_cores &gt; 1,
+the cells to be predicted are split into blocks that are processed simultaneously by each model,
+which reduces computation time for large scales and high resolution. Predictions are the same
+as those obtained sequentially. Because starting the parallel workers takes a few seconds and
+each worker needs its own memory, it is not recommended for small rasters. It can be combined
+with nchunk. Default = 1</p></dd>
 
 </dl></div>
     <div class="section level2">
@@ -419,6 +429,22 @@ Default "cloglog".</p></dd>
 <span class="r-in"><span>  nchunk <span class="op">=</span> <span class="fl">4</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> Predicting individual models</span>
+<span class="r-in"><span></span></span>
+<span class="r-in"><span><span class="co">## %######################################################%##</span></span></span>
+<span class="r-in"><span><span class="co">#                                                          #</span></span></span>
+<span class="r-in"><span><span class="co">####             Predict models in parallel             ####</span></span></span>
+<span class="r-in"><span><span class="co">#                                                          #</span></span></span>
+<span class="r-in"><span><span class="co">## %######################################################%##</span></span></span>
+<span class="r-in"><span><span class="co"># Using several cores reduces computation time when models are predicted</span></span></span>
+<span class="r-in"><span><span class="co"># for large scales and high resolution</span></span></span>
+<span class="r-in"><span></span></span>
+<span class="r-in"><span><span class="va">list_p</span> <span class="op">&lt;-</span> <span class="fu">sdm_predict</span><span class="op">(</span></span></span>
+<span class="r-in"><span>  models <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span><span class="va">mglm</span>, <span class="va">mraf</span>, <span class="va">mgbm</span><span class="op">)</span>,</span></span>
+<span class="r-in"><span>  pred <span class="op">=</span> <span class="va">somevar</span>,</span></span>
+<span class="r-in"><span>  thr <span class="op">=</span> <span class="st">"max_fpb"</span>,</span></span>
+<span class="r-in"><span>  n_cores <span class="op">=</span> <span class="fl">2</span></span></span>
+<span class="r-in"><span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Predicting list of individual models</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>

@@ -1,5 +1,23 @@
 # Changelog
 
+## flexsdm (development version)
+
+- [`sdm_predict()`](https://sjevelazco.github.io/flexsdm/reference/sdm_predict.md)
+  has a new argument `n_cores` to predict models in parallel, which
+  reduces computation time for large scales and high resolution. It uses
+  the parallelization packages already required by flexsdm and returns
+  the same predictions as the sequential process. Default `n_cores = 1`.
+
+- Fixed a bug in
+  [`sdm_predict()`](https://sjevelazco.github.io/flexsdm/reference/sdm_predict.md)
+  whereby, in models with two or more categorical predictors, only the
+  last one was checked for levels not used in model fitting, causing
+  prediction to fail. Prediction of
+  [`fit_svm()`](https://sjevelazco.github.io/flexsdm/reference/fit_svm.md)
+  and
+  [`tune_svm()`](https://sjevelazco.github.io/flexsdm/reference/tune_svm.md)
+  models with two or more categorical predictors was also fixed.
+
 ## flexsdm 1.4.2
 
 CRAN release: 2026-10-24
