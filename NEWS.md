@@ -1,3 +1,9 @@
+# flexsdm (development version)
+
+- `sdm_predict()` has a new argument `n_cores` to predict models in parallel, which reduces computation time for large scales and high resolution. It uses the parallelization packages already required by flexsdm and returns the same predictions as the sequential process. Default `n_cores = 1`.
+
+- Fixed a bug in `sdm_predict()` whereby, in models with two or more categorical predictors, only the last one was checked for levels not used in model fitting, causing prediction to fail. Prediction of `fit_svm()` and `tune_svm()` models with two or more categorical predictors was also fixed.
+
 # flexsdm 1.4.2
 - `tune_max`: a grid combination whose fits all failed was assigned the previous combination's model/performance (stale `mod`); now initialised to `NULL` and checked with `is.null()` (#478)
 - `fit_max`: the final refit fallback used the CV loop index in its check and could discard a successful fit; it now uses `is.null(mod)` and falls back on presences + background (`data_2`) (#478)

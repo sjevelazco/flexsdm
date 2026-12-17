@@ -220,6 +220,11 @@ fit_svm <- function(
         )
     )
 
+    attr(mod, "xlevels") <- lapply(
+      Filter(is.factor, data[intersect(setdiff(all.vars(formula1), response), names(data))]),
+      levels
+    )
+
     result <- list(
       model = mod
     )
@@ -354,6 +359,12 @@ fit_svm <- function(
       )
       pm <- length(mod@prob.model[[1]])
     }
+
+    # Levels of categorical predictors, needed by sdm_predict
+    attr(mod, "xlevels") <- lapply(
+      Filter(is.factor, data[intersect(setdiff(all.vars(formula1), response), names(data))]),
+      levels
+    )
 
     pred_test <- data.frame(
       pr_ab = data.frame(data)[, response],

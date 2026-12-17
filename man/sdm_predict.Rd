@@ -12,7 +12,8 @@ sdm_predict(
   con_thr = FALSE,
   predict_area = NULL,
   clamp = TRUE,
-  pred_type = "cloglog"
+  pred_type = "cloglog",
+  n_cores = 1
 )
 }
 \arguments{
@@ -55,6 +56,13 @@ seen during model training. Only valid for Maxent model (see tune_mx and fit_mx)
 \item{pred_type}{character. Type of response required available "link", "exponential",
 "cloglog" and "logistic". Only valid for Maxent model (see tune_mx and fit_mx).
 Default "cloglog".}
+
+\item{n_cores}{integer. Number of cores used to predict models in parallel. When n_cores > 1,
+the cells to be predicted are split into blocks that are processed simultaneously by each model,
+which reduces computation time for large scales and high resolution. Predictions are the same
+as those obtained sequentially. Because starting the parallel workers takes a few seconds and
+each worker needs its own memory, it is not recommended for small rasters. It can be combined
+with nchunk. Default = 1}
 }
 \value{
 A list of SpatRaster with continuous and/or binary predictions
@@ -230,6 +238,21 @@ ind_p <- sdm_predict(
   con_thr = FALSE,
   predict_area = NULL,
   nchunk = 4
+)
+
+## \%######################################################\%##
+#                                                          #
+####             Predict models in parallel             ####
+#                                                          #
+## \%######################################################\%##
+# Using several cores reduces computation time when models are predicted
+# for large scales and high resolution
+
+list_p <- sdm_predict(
+  models = list(mglm, mraf, mgbm),
+  pred = somevar,
+  thr = "max_fpb",
+  n_cores = 2
 )
 }
 
