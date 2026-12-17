@@ -438,3 +438,124 @@ test_that("test for prdicting ensemble of small models", {
 
   expect_equal(terra::nlyr(p[[1]]), 1)
 })
+
+
+test_that("parallel prediction returns the same values as sequential prediction", {
+  somevar <- terra::rast(system.file("external/somevar.tif", package = "flexsdm"))
+  somevar <- terra::aggregate(somevar, fact = 2)
+
+  data("spp")
+  set.seed(1)
+  spp_ <- spp[spp$species == "sp2", ]
+  spp_ <- sdm_extract(
+    data = spp_,
+    x = "x",
+    y = "y",
+    env_layer = somevar,
+    filter_na = TRUE
+  )
+  spp_ <- part_random(
+    data = spp_,
+    pr_ab = "pr_ab",
+    method = c(method = "kfold", folds = 3)
+  )
+
+  args <- list(
+    data = spp_,
+    response = "pr_ab",
+    predictors = c("CFP_1", "CFP_2", "CFP_3", "CFP_4"),
+    partition = ".part",
+    thr = "max_sens_spec"
+  )
+  models <- list(do.call(fit_glm, args), do.call(fit_raf, args))
+
+  p_seq <- sdm_predict(models = models, pred = somevar, thr = "max_sens_spec")
+  p_par <- sdm_predict(
+    models = models,
+    pred = somevar,
+    thr = "max_sens_spec",
+    n_cores = 2
+  )
+
+  expect_equal(names(p_par), names(p_seq))
+  for (i in seq_along(p_seq)) {
+    expect_equal(terra::values(p_par[[i]]), terra::values(p_seq[[i]]))
+  }
+
+  expect_error(
+    sdm_predict(models = models, pred = somevar, n_cores = 0),
+    "n_cores must be a positive integer"
+  )
+})
+
+
+test_that("levels not used in model fitting are detected in all categorical predictors", {
+  set.seed(1)
+  r <- terra::rast(nrows = 40, ncols = 40, nlyrs = 3, vals = runif(4800))
+  names(r) <- c("x1", "f1", "f2")
+  for (k in 2:3) {
+    r[[k]] <- terra::classify(r[[k]], cbind(c(0, .33, .66), c(.33, .66, 1), 1:3))
+    levels(r[[k]]) <- setNames(data.frame(1:3, c("a", "b", "c")), c("id", names(r)[k]))
+  }
+  env <- terra::as.data.frame(r, na.rm = TRUE)
+  d <- env
+  d$pr_ab <- rbinom(nrow(d), 1, plogis(2 * d$x1 - 1))
+
+  fit <- function(fun, data) {
+    args <- list(
+      data = data,
+      response = "pr_ab",
+      predictors = "x1",
+      predictors_f = c("f1", "f2"),
+      partition = ".part",
+      thr = "max_sens_spec"
+    )
+    if (fun == "fit_gam") args$k <- 3
+    suppressWarnings(suppressMessages(do.call(fun, args)))
+  }
+  predicted <- function(m) {
+    p <- suppressMessages(sdm_predict(m, r))
+    terra::values(p[[1]])[, 1]
+  }
+  direct <- function(fun, mod, newdata) {
+    as.vector(switch(fun,
+      fit_glm = stats::predict(mod, newdata, type = "response"),
+      fit_gam = mgcv::predict.gam(mod, newdata, type = "response"),
+      fit_raf = stats::predict(mod, newdata, type = "prob")[, 2],
+      fit_net = stats::predict(mod, newdata, type = "raw"),
+      fit_svm = kernlab::predict(mod, newdata, type = "prob")[, 2]
+    ))
+  }
+
+  for (absent in list("f1", "f2", c("f1", "f2"), character(0))) {
+    seen <- rep(TRUE, nrow(d))
+    for (v in absent) seen <- seen & d[[v]] != "c"
+    train <- droplevels(d[seen, ])
+    train$.part <- rep(1:3, length.out = nrow(train))
+
+    for (fun in c("fit_glm", "fit_gam", "fit_raf", "fit_net", "fit_svm")) {
+      m <- fit(fun, train)
+      p <- predicted(m)
+      label <- paste(fun, "with unseen levels in", toString(absent))
+
+      newdata <- env[seen, ]
+      for (v in c("f1", "f2")) {
+        newdata[[v]] <- factor(as.character(newdata[[v]]), levels = levels(train[[v]]))
+      }
+      expect_true(all(p[!seen] == 0), label = label)
+      expect_equal(
+        p[seen],
+        direct(fun, m$model, newdata),
+        tolerance = 1e-5,
+        label = label
+      )
+
+      # ksvm models fitted with older versions don't store the factor levels
+      if (fun == "fit_svm") {
+        old <- m
+        attr(old$model, "xlevels") <- NULL
+        expect_equal(predicted(old), p, label = paste(label, "(old model)"))
+      }
+    }
+  }
+})

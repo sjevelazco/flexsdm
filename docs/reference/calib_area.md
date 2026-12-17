@@ -90,7 +90,6 @@ ca_toy
 # \donttest{
 require(terra)
 #> Loading required package: terra
-#> terra 1.9.50
 #> 
 #> Attaching package: ‘terra’
 #> The following objects are masked from ‘package:testthat’:

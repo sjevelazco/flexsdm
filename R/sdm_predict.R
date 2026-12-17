@@ -37,6 +37,12 @@
 #' @param pred_type character. Type of response required available "link", "exponential",
 #' "cloglog" and "logistic". Only valid for Maxent model (see tune_mx and fit_mx).
 #' Default "cloglog".
+#' @param n_cores integer. Number of cores used to predict models in parallel. When n_cores > 1,
+#' the cells to be predicted are split into blocks that are processed simultaneously by each model,
+#' which reduces computation time for large scales and high resolution. Predictions are the same
+#' as those obtained sequentially. Because starting the parallel workers takes a few seconds and
+#' each worker needs its own memory, it is not recommended for small rasters. It can be combined
+#' with nchunk. Default = 1
 #'
 #' @return A list of SpatRaster with continuous and/or binary predictions
 #'
@@ -216,6 +222,21 @@
 #'   predict_area = NULL,
 #'   nchunk = 4
 #' )
+#'
+#' ## %######################################################%##
+#' #                                                          #
+#' ####             Predict models in parallel             ####
+#' #                                                          #
+#' ## %######################################################%##
+#' # Using several cores reduces computation time when models are predicted
+#' # for large scales and high resolution
+#'
+#' list_p <- sdm_predict(
+#'   models = list(mglm, mraf, mgbm),
+#'   pred = somevar,
+#'   thr = "max_fpb",
+#'   n_cores = 2
+#' )
 #' }
 #'
 sdm_predict <-
@@ -227,9 +248,20 @@ sdm_predict <-
     con_thr = FALSE,
     predict_area = NULL,
     clamp = TRUE,
-    pred_type = "cloglog"
+    pred_type = "cloglog",
+    n_cores = 1
   ) {
     . <- model <- threshold <- thr_value <- NULL
+
+    if (
+      !is.numeric(n_cores) ||
+        length(n_cores) != 1 ||
+        !is.finite(n_cores) ||
+        n_cores < 1 ||
+        n_cores %% 1 != 0
+    ) {
+      stop("n_cores must be a positive integer")
+    }
 
     if (is.null(names(models))) {
       message("Predicting list of individual models")
@@ -364,6 +396,17 @@ sdm_predict <-
       model_c[[i]] <- r
     }
 
+    # Start workers for parallel prediction
+    cl <- NULL
+    if (n_cores > 1) {
+      cl <- parallel::makeCluster(n_cores)
+      on.exit(parallel::stopCluster(cl), add = TRUE)
+      parallel::clusterCall(cl, .libPaths, .libPaths())
+    }
+    pred_fun <- function(model, newdata, algorithm) {
+      predict_blocks(model, newdata, algorithm, clamp, pred_type, cl)
+    }
+
     # Write here the loop
     for (CH in seq_len((length(set) - 1))) {
       rowset <- set[CH]:(set[CH + 1] - 1)
@@ -386,42 +429,19 @@ sdm_predict <-
           r[!is.na(r)] <- NA
 
           # Test factor levels
-          f <- names(m[[i]]$xlevels)
-          if (length(f) > 0) {
-            for (ii in 1:length(f)) {
-              vf <- m[[i]]$xlevels[[f[ii]]] %>% unique()
-              vf2 <- pred_df[, (f[ii])] %>% unique()
-              vfilter <- list()
-              if (sum(!vf2 %in% vf) > 0) {
-                vfilter[[ii]] <- !pred_df[, (f[ii])] %in% vf
-              }
-            }
-            if (length(vfilter) > 0) {
-              if (length(vfilter) > 1) {
-                vfilter <- vapply(do.call("rbind", vfilter), any, logical(1))
-              } else {
-                vfilter <- vfilter[[1]]
-              }
-            } else {
-              vfilter <- 0
-            }
-          } else {
-            vfilter <- 0
-          }
+          vfilter <- unseen_levels(pred_df, m[[i]]$xlevels)
 
           if (sum(vfilter) > 0) {
             v <- rep(0, nrow(pred_df))
-            v[!vfilter] <-
-              c(mgcv::predict.gam(
-                m[[i]],
-                pred_df[!vfilter, ],
-                type = "response"
-              ))
+            if (any(!vfilter)) {
+              v[!vfilter] <-
+                pred_fun(m[[i]], pred_df[!vfilter, ], "gam")
+            }
             r[as.numeric(rownames(pred_df))] <- v
             rm(v)
           } else {
             r[as.numeric(rownames(pred_df))] <-
-              c(mgcv::predict.gam(m[[i]], pred_df, type = "response"))
+              pred_fun(m[[i]], pred_df, "gam")
           }
 
           model_c[[i]][rowset] <- r[rowset]
@@ -436,15 +456,8 @@ sdm_predict <-
         for (i in wm) {
           r <- pred[[!terra::is.factor(pred)]][[1]]
           r[!is.na(r)] <- NA
-          suppressWarnings(
-            r[as.numeric(rownames(pred_df))] <-
-              predict.graf(
-                object = m[[i]],
-                newdata = pred_df[, names(m[[i]]$obsx)],
-                type = "response",
-                CI = NULL
-              )
-          )
+          r[as.numeric(rownames(pred_df))] <-
+            pred_fun(m[[i]], pred_df[, names(m[[i]]$obsx)], "graf")
           if (length(m[[i]]$facs)) {
             r[(na_mask + is.na(r)) == 1] <- 0
           }
@@ -458,38 +471,19 @@ sdm_predict <-
         wm <- names(wm)
         for (i in wm) {
           # Test factor levels
-          f <- which(sapply(m[[i]]$data, class) == "factor")
-          if (length(f) > 0) {
-            for (ii in 1:length(f)) {
-              vf <- m[[i]]$data[, f[ii]] %>% unique()
-              vf2 <- pred_df[, names(f[ii])] %>% unique()
-              vfilter <- list()
-              if (sum(!vf2 %in% vf) > 0) {
-                vfilter[[ii]] <- !pred_df[, names(f[ii])] %in% vf
-              }
-            }
-            if (length(vfilter) > 0) {
-              if (length(vfilter) > 1) {
-                vfilter <- vapply(do.call("rbind", vfilter), any, logical(1))
-              } else {
-                vfilter <- vfilter[[1]]
-              }
-            } else {
-              vfilter <- 0
-            }
-          } else {
-            vfilter <- 0
-          }
+          vfilter <- unseen_levels(pred_df, m[[i]]$xlevels)
 
           if (sum(vfilter) > 0) {
             v <- rep(0, nrow(pred_df))
-            v[!vfilter] <-
-              stats::predict(m[[i]], pred_df[!vfilter, ], type = "response")
+            if (any(!vfilter)) {
+              v[!vfilter] <-
+                pred_fun(m[[i]], pred_df[!vfilter, ], "glm")
+            }
             r[as.numeric(rownames(pred_df))] <- v
             rm(v)
           } else {
             r[as.numeric(rownames(pred_df))] <-
-              stats::predict(m[[i]], pred_df, type = "response")
+              pred_fun(m[[i]], pred_df, "glm")
           }
 
           model_c[[i]][rowset] <- r[rowset]
@@ -504,7 +498,7 @@ sdm_predict <-
           r <- pred[[!terra::is.factor(pred)]][[1]]
           r[!is.na(r)] <- NA
           r[as.numeric(rownames(pred_df))] <-
-            suppressMessages(stats::predict(m[[i]], pred_df, type = "response"))
+            pred_fun(m[[i]], pred_df, "gbm")
 
           model_c[[i]][rowset] <- r[rowset]
         }
@@ -518,12 +512,7 @@ sdm_predict <-
           r <- pred[[!terra::is.factor(pred)]][[1]]
           r[!is.na(r)] <- NA
           r[as.numeric(rownames(pred_df))] <-
-            predict_maxnet(
-              object = m[[i]],
-              newdata = pred_df,
-              clamp = clamp,
-              type = pred_type
-            )
+            pred_fun(m[[i]], pred_df, "maxnet")
           model_c[[i]][rowset] <- r[rowset]
         }
       }
@@ -537,40 +526,20 @@ sdm_predict <-
           r[!is.na(r)] <- NA
 
           # Test factor levels
-          f <- (m[[i]]$xlevels)
-
-          if (length(f) > 0) {
-            for (ii in 1:length(f)) {
-              vf <- f[[ii]] %>%
-                unique()
-              vf2 <- pred_df[, names(f[ii])] %>% unique()
-              vfilter <- list()
-              if (sum(!vf2 %in% vf) > 0) {
-                vfilter[[ii]] <- !pred_df[, names(f[ii])] %in% vf
-              }
-            }
-            if (length(vfilter) > 0) {
-              if (length(vfilter) > 1) {
-                vfilter <- vapply(do.call("rbind", vfilter), any, logical(1))
-              } else {
-                vfilter <- vfilter[[1]]
-              }
-            } else {
-              vfilter <- 0
-            }
-          } else {
-            vfilter <- 0
-          }
+          f <- m[[i]]$xlevels
+          vfilter <- unseen_levels(pred_df, f)
 
           if (sum(vfilter) > 0) {
             v <- rep(0, nrow(pred_df))
-            v[!vfilter] <-
-              stats::predict(m[[i]], pred_df[!vfilter, ], type = "raw")
+            if (any(!vfilter)) {
+              v[!vfilter] <-
+                pred_fun(m[[i]], pred_df[!vfilter, ], "nnet")
+            }
             r[as.numeric(rownames(pred_df))] <- v
             rm(v)
           } else {
             r[as.numeric(rownames(pred_df))] <-
-              stats::predict(m[[i]], pred_df, type = "raw")
+              pred_fun(m[[i]], pred_df, "nnet")
           }
 
           if (length(f) > 0) {
@@ -594,46 +563,27 @@ sdm_predict <-
             m[[i]]$forest$xlevels[sapply(m[[i]]$forest$xlevels, function(x) {
               class(x) == "character"
             })]
-          if (length(f) > 0) {
-            for (ii in 1:length(f)) {
-              vf <- f[[ii]] %>%
-                unique()
-              vf2 <- pred_df[, names(f[ii])] %>% unique()
-              vfilter <- list()
-              if (sum(!vf2 %in% vf) > 0) {
-                vfilter[[ii]] <- !pred_df[, names(f[ii])] %in% vf
-              }
-            }
-            if (length(vfilter) > 0) {
-              if (length(vfilter) > 1) {
-                vfilter <- vapply(do.call("rbind", vfilter), any, logical(1))
-              } else {
-                vfilter <- vfilter[[1]]
-              }
-            } else {
-              vfilter <- 0
-            }
-          } else {
-            vfilter <- 0
-          }
+          vfilter <- unseen_levels(pred_df, f)
 
           if (sum(vfilter) > 0) {
             v <- rep(0, nrow(pred_df))
-            v[!vfilter] <-
-              stats::predict(
-                m[[i]],
-                pred_df[!vfilter, ] %>%
-                  dplyr::mutate(dplyr::across(
-                    .cols = names(f),
-                    .fns = ~ droplevels(.)
-                  )),
-                type = "prob"
-              )[, 2]
+            if (any(!vfilter)) {
+              v[!vfilter] <-
+                pred_fun(
+                  m[[i]],
+                  pred_df[!vfilter, ] %>%
+                    dplyr::mutate(dplyr::across(
+                      .cols = names(f),
+                      .fns = ~ droplevels(.)
+                    )),
+                  "randomforest"
+                )
+            }
             r[as.numeric(rownames(pred_df))] <- v
             rm(v)
           } else {
             r[as.numeric(rownames(pred_df))] <-
-              stats::predict(m[[i]], pred_df, type = "prob")[, 2]
+              pred_fun(m[[i]], pred_df, "randomforest")
           }
 
           model_c[[i]][rowset] <- r[rowset]
@@ -649,54 +599,22 @@ sdm_predict <-
           r[!is.na(r)] <- NA
 
           # Test factor levels
-          f_n <- which(sapply(pred_df, class) == "factor") %>% names()
-          f_n2 <- m[[i]]@xmatrix[[1]] %>% colnames()
-          f <- lapply(f_n, function(x) {
-            gsub(x, "", grep(x, f_n2, value = TRUE))
-          })
-          names(f) <- f_n
+          f <- ksvm_levels(m[[i]], pred_df)
+          vfilter <- unseen_levels(pred_df, f)
 
-          if (length(f) > 0) {
-            for (ii in 1:length(f)) {
-              vf <- f[[ii]] %>%
-                unique()
-              vf2 <- pred_df[, names(f[ii])] %>% unique()
-              vfilter <- list()
-              if (sum(!vf2 %in% vf) > 0) {
-                vfilter[[ii]] <- !pred_df[, names(f[ii])] %in% vf
-              }
-            }
-            if (length(vfilter) > 0) {
-              if (length(vfilter) > 1) {
-                vfilter <- vapply(do.call("rbind", vfilter), any, logical(1))
-              } else {
-                vfilter <- vfilter[[1]]
-              }
-            } else {
-              vfilter <- 0
-            }
-          } else {
-            vfilter <- 0
+          # ksvm builds dummy variables from factor levels, so they must be
+          # the same, and in the same order, as those used in model fitting
+          svm_df <- pred_df[!vfilter, , drop = FALSE]
+          for (ii in names(f)) {
+            svm_df[[ii]] <- factor(as.character(svm_df[[ii]]), levels = f[[ii]])
           }
 
-          if (sum(vfilter) > 0) {
-            v <- rep(0, nrow(pred_df))
-            v[!vfilter] <-
-              kernlab::predict(
-                m[[i]],
-                pred_df[!vfilter, ] %>%
-                  dplyr::mutate(dplyr::across(
-                    .cols = names(f),
-                    .fns = ~ droplevels(.)
-                  )),
-                type = "prob"
-              )[, 2]
-            r[as.numeric(rownames(pred_df))] <- v
-            rm(v)
-          } else {
-            r[as.numeric(rownames(pred_df))] <-
-              kernlab::predict(m[[i]], pred_df, type = "prob")[, 2]
+          v <- rep(0, nrow(pred_df))
+          if (nrow(svm_df) > 0) {
+            v[!vfilter] <- pred_fun(m[[i]], svm_df, "ksvm")
           }
+          r[as.numeric(rownames(pred_df))] <- v
+          rm(v, svm_df)
           model_c[[i]][rowset] <- r[rowset]
         }
       }
@@ -709,11 +627,7 @@ sdm_predict <-
           r <- pred[[!terra::is.factor(pred)]][[1]]
           r[!is.na(r)] <- NA
           r[as.numeric(rownames(pred_df))] <-
-            map_env_dist(
-              training_data = m[[i]]$domain,
-              projection_data = pred_df,
-              metric = "domain"
-            )
+            pred_fun(m[[i]], pred_df, "domain")
           model_c[[i]][rowset] <- r[rowset]
         }
       }
@@ -919,3 +833,111 @@ sdm_predict <-
       return(result)
     }
   }
+
+
+#' Predict one model for a data.frame of predictors
+#'
+#' @noRd
+predict_rows <- function(newdata, model, algorithm, clamp, pred_type) {
+  v <- switch(algorithm,
+    gam = mgcv::predict.gam(model, newdata, type = "response"),
+    graf = suppressWarnings(
+      predict.graf(
+        object = model,
+        newdata = newdata,
+        type = "response",
+        CI = NULL
+      )
+    ),
+    glm = stats::predict(model, newdata, type = "response"),
+    gbm = suppressMessages(stats::predict(model, newdata, type = "response")),
+    maxnet = predict_maxnet(
+      object = model,
+      newdata = newdata,
+      clamp = clamp,
+      type = pred_type
+    ),
+    nnet = stats::predict(model, newdata, type = "raw"),
+    randomforest = stats::predict(model, newdata, type = "prob")[, 2],
+    ksvm = kernlab::predict(model, newdata, type = "prob")[, 2],
+    domain = map_env_dist(
+      training_data = model$domain,
+      projection_data = newdata,
+      metric = "domain"
+    )
+  )
+  as.vector(v)
+}
+
+#' Predict one model, splitting rows among the workers of a cluster if one is provided
+#'
+#' @noRd
+predict_blocks <- function(model, newdata, algorithm, clamp, pred_type, cl = NULL) {
+  n <- nrow(newdata)
+  # Small datasets are not worth the cost of sending them to the workers
+  if (is.null(cl) || n < 1000 * length(cl)) {
+    return(predict_rows(newdata, model, algorithm, clamp, pred_type))
+  }
+  # More blocks than workers, so faster workers can take on more blocks
+  nblock <- min(length(cl) * 4, floor(n / 250))
+  id <- sort(rep_len(seq_len(nblock), n))
+  blocks <- lapply(split(seq_len(n), id), function(x) newdata[x, , drop = FALSE])
+  v <- parallel::clusterApplyLB(
+    cl,
+    blocks,
+    predict_rows,
+    model = model,
+    algorithm = algorithm,
+    clamp = clamp,
+    pred_type = pred_type
+  )
+  unlist(v, use.names = FALSE)
+}
+
+#' Identify rows having, for any categorical predictor, levels not used in model fitting
+#'
+#' @param levels_list named list with the training levels of each categorical predictor
+#' @noRd
+unseen_levels <- function(newdata, levels_list) {
+  unseen <- rep(FALSE, nrow(newdata))
+  for (v in names(levels_list)) {
+    unseen <- unseen | !(newdata[[v]] %in% levels_list[[v]])
+  }
+  unseen
+}
+
+#' Get the training levels of the categorical predictors of a ksvm model
+#'
+#' @noRd
+ksvm_levels <- function(model, newdata) {
+  lv <- attr(model, "xlevels")
+  if (length(lv) > 0) {
+    return(lv)
+  }
+
+  # Models fitted with older versions of flexsdm do not store the levels, so they
+  # are inferred from the names of the dummy variables
+  cols <- colnames(model@xmatrix[[1]])
+  fac <- names(newdata)[sapply(newdata, is.factor)]
+  found <- lapply(fac, function(x) {
+    l <- levels(newdata[[x]])
+    l[paste0(x, l) %in% cols]
+  })
+  names(found) <- fac
+  found <- found[lengths(found) > 0]
+  first_col <- sapply(names(found), function(x) {
+    min(match(paste0(x, found[[x]]), cols))
+  })
+  found <- found[order(first_col)]
+
+  # Except for the first factor, the reference level has no dummy variable. It is
+  # assumed to be the first level without one
+  for (j in seq_along(found)[-1]) {
+    l <- levels(newdata[[names(found)[j]]])
+    ref <- setdiff(l, found[[j]])
+    if (length(ref) > 0) {
+      found[[j]] <- c(ref[1], found[[j]])
+    }
+  }
+  found
+}

@@ -535,8 +535,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x764af6e5f0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a24714120>
 #> 
 #> $facs
 #> named integer(0)
@@ -811,8 +811,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7656e9a350>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a22060fc8>
 #> 
 #> $facs
 #> named integer(0)
@@ -1087,8 +1087,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7653a6eb68>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a21ffcaf8>
 #> 
 #> $facs
 #> named integer(0)
@@ -1363,8 +1363,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7650feb7e0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a18b804d8>
 #> 
 #> $facs
 #> named integer(0)
@@ -1639,8 +1639,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x764e246d28>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1bd97038>
 #> 
 #> $facs
 #> named integer(0)
@@ -1915,8 +1915,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x764891d8c0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1e8f1508>
 #> 
 #> $facs
 #> named integer(0)
@@ -2191,8 +2191,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7640ea75b0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a17cd31c0>
 #> 
 #> $facs
 #> named integer(0)
@@ -2467,8 +2467,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7643a7e2a8>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a199cceb0>
 #> 
 #> $facs
 #> named integer(0)
@@ -2743,8 +2743,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x76459252d8>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1afb7380>
 #> 
 #> $facs
 #> named integer(0)
@@ -3019,8 +3019,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7647a30fc8>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1c386dd0>
 #> 
 #> $facs
 #> named integer(0)
@@ -3295,8 +3295,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7642c857e0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a15f43460>
 #> 
 #> $facs
 #> named integer(0)
@@ -3571,8 +3571,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x764351d150>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a2a82c1c8>
 #> 
 #> $facs
 #> named integer(0)
@@ -3847,8 +3847,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x765961c430>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a269460e8>
 #> 
 #> $facs
 #> named integer(0)
@@ -4123,8 +4123,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7653b7c548>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a253b6dd0>
 #> 
 #> $facs
 #> named integer(0)
@@ -4399,8 +4399,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x76513d66d0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a223cc4d8>
 #> 
 #> $facs
 #> named integer(0)
@@ -4675,8 +4675,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x764e0ffb60>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a2733f070>
 #> 
 #> $facs
 #> named integer(0)
@@ -4951,8 +4951,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7648854660>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1b5d7ab8>
 #> 
 #> $facs
 #> named integer(0)
@@ -5227,8 +5227,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x764548eba0>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a17322008>
 #> 
 #> $facs
 #> named integer(0)
@@ -5482,8 +5482,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7647aa3968>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a18cfb268>
 #> 
 #> $facs
 #> named integer(0)
@@ -5737,8 +5737,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7649038b30>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1a2a25f0>
 #> 
 #> $facs
 #> named integer(0)
@@ -5992,8 +5992,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x763e4fef58>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a1b2b0900>
 #> 
 #> $facs
 #> named integer(0)
@@ -6268,8 +6268,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x7640c0fce8>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a12cee7b0>
 #> 
 #> $facs
 #> named integer(0)
@@ -6544,8 +6544,8 @@ esm_gau_t1$esm_model # bivariate model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x764329f968>
-#> <environment: 0x765fa673b8>
+#> <bytecode: 0x7a21048430>
+#> <environment: 0x7a16419498>
 #> 
 #> $facs
 #> named integer(0)

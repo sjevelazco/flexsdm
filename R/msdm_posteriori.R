@@ -125,7 +125,7 @@
 #' @importFrom grDevices chull
 #' @importFrom methods is
 #' @importFrom stats na.exclude
-#' @importFrom terra rast extract vect rasterize crs buffer patches match mask unique as.polygons distance convHull
+#' @importFrom terra rast extract vect rasterize crs buffer patches match mask unique as.polygons distance hull
 #'
 #' @examples
 #' # Toy data: small raster and records of one species to keep this example fast
@@ -346,7 +346,7 @@ msdm_posteriori <- function(
 
   # 'mcp' method----
   if (method == "mcp") {
-    hull <- terra::convHull(pts1)
+    hull <- terra::hull(pts1, type = "convex")
     result_cont <- terra::mask(cont_suit, hull, updatevalue = 0)
   }
 
@@ -364,7 +364,7 @@ msdm_posteriori <- function(
         )
       }
     }
-    hull <- terra::convHull(pts1)
+    hull <- terra::hull(pts1, type = "convex")
     hull <- terra::buffer(hull, width = buffer)
     result_cont <- terra::mask(cont_suit, hull, updatevalue = 0)
   }
