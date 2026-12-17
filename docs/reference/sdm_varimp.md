@@ -291,18 +291,18 @@ vip_t <- sdm_varimp(
 
 vip_t
 #> # A tibble: 54 × 17
-#>    model threshold    predictors    TPR    TNR W_TPR_TNR SORENSEN JACCARD    FPB
-#>    <chr> <chr>        <chr>       <dbl>  <dbl>     <dbl>    <dbl>   <dbl>  <dbl>
-#>  1 max   equal_sens_… aet        0.0571 0.0571    0.0571   0.0571  0.0619 0.124 
-#>  2 max   max_sens_sp… aet        0.0823 0.0514    0.0669   0.0587  0.0723 0.145 
-#>  3 max   max_sorensen aet        0      0.172     0.0807   0.0438  0.0547 0.109 
-#>  4 max   equal_sens_… ppt_jja    0.0137 0.0137    0.0137   0.0137  0.0153 0.0305
-#>  5 max   max_sens_sp… ppt_jja    0.142  0         0.0290   0.0507  0.0629 0.126 
-#>  6 max   max_sorensen ppt_jja    0.0729 0.0126    0.0427   0.0412  0.0516 0.103 
-#>  7 max   equal_sens_… pH         0.0311 0.0311    0.0311   0.0311  0.0344 0.0688
-#>  8 max   max_sens_sp… pH         0.0757 0         0.0334   0.0367  0.0461 0.0922
-#>  9 max   max_sorensen pH         0.0257 0.0611    0.0434   0.0310  0.0391 0.0782
-#> 10 max   equal_sens_… awc        0.0771 0.0771    0.0771   0.0771  0.0824 0.165 
+#>    model threshold   predictors    TPR     TNR W_TPR_TNR SORENSEN JACCARD    FPB
+#>    <chr> <chr>       <chr>       <dbl>   <dbl>     <dbl>    <dbl>   <dbl>  <dbl>
+#>  1 max   equal_sens… aet        0.0574 0.0574     0.0574   0.0574  0.0622 0.124 
+#>  2 max   max_sens_s… aet        0.109  0.0289     0.0690   0.0666  0.0815 0.163 
+#>  3 max   max_sorens… aet        0      0.185      0.0853   0.0454  0.0566 0.113 
+#>  4 max   equal_sens… ppt_jja    0.0171 0.0171     0.0171   0.0171  0.0191 0.0382
+#>  5 max   max_sens_s… ppt_jja    0.147  0          0.0281   0.0515  0.0639 0.128 
+#>  6 max   max_sorens… ppt_jja    0.0829 0.00114    0.0420   0.0432  0.0539 0.108 
+#>  7 max   equal_sens… pH         0.0380 0.0380     0.0380   0.0380  0.0417 0.0835
+#>  8 max   max_sens_s… pH         0.0671 0.00743    0.0373   0.0370  0.0465 0.0929
+#>  9 max   max_sorens… pH         0.0203 0.0734     0.0469   0.0318  0.0400 0.0801
+#> 10 max   equal_sens… awc        0.0717 0.0717     0.0717   0.0717  0.0769 0.154 
 #> # ℹ 44 more rows
 #> # ℹ 8 more variables: OR <dbl>, TSS <dbl>, KAPPA <dbl>, MCC <dbl>, AUC <dbl>,
 #> #   BOYCE <dbl>, CRPS <dbl>, IMAE <dbl>

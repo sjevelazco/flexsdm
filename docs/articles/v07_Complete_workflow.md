@@ -217,7 +217,7 @@ study extent.
 `# If you have a polygon for your study extent, you can define like bbox <- st_bbox(study_extent)`\
 \
 `# Download WorldClim bioclimatic variables at 10 arc-minutes resolution (you can adjust the spatial resolution with the res argument)`\
-`env_data`` ``<-`` ``geodata``::`[`worldclim_global`](https://rspatial.github.io/geodata/reference/worldclim.html)`(``var ``=`` ``"bio"``, res ``=`` ``10``, path ``=`` ``temp_dir``)`` ``# tempdir()`\
+`env_data`` ``<-`` ``geodata``::``worldclim_global``(``var ``=`` ``"bio"``, res ``=`` ``10``, path ``=`` ``temp_dir``)`` ``# tempdir()`\
 \
 `# Crop to our area of interest -- retain all variables for now -- we will correct for multicollinearity later`\
 `env_data`` ``<-`` ``terra``::`[`crop`](https://rspatial.github.io/terra/reference/crop.html)`(``env_data``, ``terra``::`[`ext`](https://rspatial.github.io/terra/reference/ext.html)`(``bbox``)``)`\
@@ -287,7 +287,7 @@ geodata::cmip6
 `for`` ``(``i`` ``in`` ``1``:`[`nrow`](https://rspatial.github.io/terra/reference/dimensions.html)`(``scenarios``)``)`` ``{`\
 `  `[`print`](https://rdrr.io/r/base/print.html)`(``scenarios``$``filename``[``i``]``)`\
 \
-`  ``fut`` ``<-`` ``geodata``::`[`cmip6_world`](https://rspatial.github.io/geodata/reference/cmip6.html)`(`\
+`  ``fut`` ``<-`` ``geodata``::``cmip6_world``(`\
 `    model ``=`` ``scenarios``$``model``[``i``]``,`\
 `    ssp ``=`` ``scenarios``$``ssp``[``i``]``,`\
 `    time ``=`` ``scenarios``$``time``[``i``]``,`\
@@ -883,8 +883,8 @@ will also generate background points for Maxent.
 `      x ``=`` ``"Longitude"``,`\
 `      y ``=`` ``"Latitude"`\
 `    ``)`` ``+`\
-`    `[`annotation_scale`](https://paleolimbot.github.io/ggspatial/reference/annotation_scale.html)`(``location ``=`` ``"br"``, width_hint ``=`` ``0.3``)`` ``+`\
-`    `[`annotation_north_arrow`](https://paleolimbot.github.io/ggspatial/reference/annotation_north_arrow.html)`(`\
+`    ``annotation_scale``(``location ``=`` ``"br"``, width_hint ``=`` ``0.3``)`` ``+`\
+`    ``annotation_north_arrow``(`\
 `      location ``=`` ``"bl"``,`\
 `      style ``=`` ``north_arrow_fancy_orienteering``,`\
 `      height ``=`` `[`unit`](https://rdrr.io/r/grid/unit.html)`(``1.5``, ``"cm"``)``,`\

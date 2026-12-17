@@ -6,6 +6,7 @@ template:
     bootswatch: united
     google_site_verification: gcou8tqRTwNjZ_Mf1kbFgAzzUcY3OF-JB2sPRPTA56I
   bootstrap: 5
+  light-switch: true
 
 # navbar setting
 navbar:
