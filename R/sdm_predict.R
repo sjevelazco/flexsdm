@@ -386,14 +386,15 @@ sdm_predict <-
     #   terra::as.data.frame(pred, cells = FALSE, na.rm = TRUE)
     # }
 
-    r <- pred[[!terra::is.factor(pred)]][[1]]
-    r[!is.na(r)] <- NA
+    # An integer predictor would truncate fractional predictions on assignment.
+    template <- terra::rast(pred, nlyrs = 1)
+    terra::values(template) <- NA_real_
 
     # Create list for storing raster for current condition
     model_c <- as.list(names(m))
     names(model_c) <- names(m)
     for (i in seq_along(model_c)) {
-      model_c[[i]] <- r
+      model_c[[i]] <- template
     }
 
     # Start workers for parallel prediction
@@ -425,8 +426,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
 
           # Test factor levels
           vfilter <- unseen_levels(pred_df, m[[i]]$xlevels)
@@ -454,8 +454,7 @@ sdm_predict <-
         na_mask <- (sum(is.na(pred)) > 1)
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
           r[as.numeric(rownames(pred_df))] <-
             pred_fun(m[[i]], pred_df[, names(m[[i]]$obsx)], "graf")
           if (length(m[[i]]$facs)) {
@@ -470,6 +469,8 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
+          r <- template
+
           # Test factor levels
           vfilter <- unseen_levels(pred_df, m[[i]]$xlevels)
 
@@ -495,8 +496,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
           r[as.numeric(rownames(pred_df))] <-
             pred_fun(m[[i]], pred_df, "gbm")
 
@@ -509,8 +509,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
           r[as.numeric(rownames(pred_df))] <-
             pred_fun(m[[i]], pred_df, "maxnet")
           model_c[[i]][rowset] <- r[rowset]
@@ -522,8 +521,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
 
           # Test factor levels
           f <- m[[i]]$xlevels
@@ -555,8 +553,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
 
           # Test factor levels
           f <-
@@ -595,8 +592,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
 
           # Test factor levels
           f <- ksvm_levels(m[[i]], pred_df)
@@ -624,8 +620,7 @@ sdm_predict <-
       if (length(wm) > 0) {
         wm <- names(wm)
         for (i in wm) {
-          r <- pred[[!terra::is.factor(pred)]][[1]]
-          r[!is.na(r)] <- NA
+          r <- template
           r[as.numeric(rownames(pred_df))] <-
             pred_fun(m[[i]], pred_df, "domain")
           model_c[[i]][rowset] <- r[rowset]
