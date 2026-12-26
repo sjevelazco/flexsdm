@@ -713,7 +713,8 @@ sdm_predict <-
         mf1 <- function(x, y) {
           terra::lapp(x, function(x) ifelse(x >= y, x, 0))
         }
-        model_c2 <- mapply(mf1, model_c, weight_data[[2]], SIMPLIFY = FALSE) %>%
+        # A SpatRaster has length one, so mapply needs a list of layers.
+        model_c2 <- mapply(mf1, as.list(model_c), weight_data[[2]], SIMPLIFY = FALSE) %>%
           terra::rast()
         ensemble_c[["meanthr"]] <- terra::app(model_c2, fun = mean, cores = 1)
         rm(model_c2)
