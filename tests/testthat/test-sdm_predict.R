@@ -336,6 +336,14 @@ test_that("test for ensemble, mask, and suit. values above threshold", {
 
   expect_true(nrow(unique(p[[1]][[2]])) > 100)
   expect_false(terra::ext(p[[1]]) == ext(somevar))
+
+  # The ensemble methods are returned in the order chosen by the caller.
+  perf <- enm$performance
+  for (method in names(p)) {
+    cutoff <- perf$thr_value[perf$model == method & perf$threshold == "max_sens_spec"]
+    values <- terra::values(p[[method]])
+    expect_equal(values[, 2], ifelse(values[, 1] >= cutoff, values[, 1], 0))
+  }
 })
 
 
