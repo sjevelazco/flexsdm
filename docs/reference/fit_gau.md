@@ -41999,8 +41999,8 @@ gaup_t1$model
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x79de17ae08>
-#> <environment: 0x79ddacbc08>
+#> <bytecode: 0x7881ef1b28>
+#> <environment: 0x787975db28>
 #> 
 #> $facs
 #> landform 
@@ -83505,8 +83505,8 @@ gaup_t2
 #> 
 #> $mnfun
 #> function(x) rep(exp.prev, nrow(x))
-#> <bytecode: 0x79de17ae08>
-#> <environment: 0x79de2c10a8>
+#> <bytecode: 0x7881ef1b28>
+#> <environment: 0x7878dc6858>
 #> 
 #> $facs
 #> landform 

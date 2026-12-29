@@ -284,8 +284,10 @@ extra_eval <-
     if (any("SpatRaster" == class(projection_data))) {
       projection_data <- projection_data[[v0]]
       # Layer base
-      extraraster <- projection_data[[1]]
-      extraraster[!is.na(extraraster)] <- 0
+      # An integer predictor would truncate fractional values on assignment.
+      extraraster <- terra::rast(projection_data, nlyrs = 1)
+      terra::values(extraraster) <-
+        ifelse(is.na(terra::values(projection_data[[1]], mat = FALSE)), NA_real_, 0)
 
       # Change resolution of raster
       if (aggreg_factor == 1) {

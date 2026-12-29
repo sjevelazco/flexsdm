@@ -1,6 +1,28 @@
 # Changelog
 
-## flexsdm (development version)
+## flexsdm 1.4.3
+
+- Fixed
+  [`sdm_predict()`](https://sjevelazco.github.io/flexsdm/reference/sdm_predict.md),
+  [`map_env_dist()`](https://sjevelazco.github.io/flexsdm/reference/map_env_dist.md)
+  and
+  [`extra_eval()`](https://sjevelazco.github.io/flexsdm/reference/extra_eval.md)
+  truncating fractional values when the first raster layer was integer,
+  which could return maps of all zeros
+  ([\#452](https://github.com/sjevelazco/flexsdm/issues/452),
+  [\#485](https://github.com/sjevelazco/flexsdm/issues/485)).
+
+- Fixed
+  [`sdm_predict()`](https://sjevelazco.github.io/flexsdm/reference/sdm_predict.md)
+  applying the wrong cutoffs in the `meanthr` ensemble, where the first
+  model’s prediction was reused for every cutoff
+  ([\#486](https://github.com/sjevelazco/flexsdm/issues/486)).
+
+- Fixed
+  [`sdm_predict()`](https://sjevelazco.github.io/flexsdm/reference/sdm_predict.md)
+  swapping thresholds between ensemble methods when they were not
+  requested in alphabetical order
+  ([\#487](https://github.com/sjevelazco/flexsdm/issues/487)).
 
 - [`sdm_predict()`](https://sjevelazco.github.io/flexsdm/reference/sdm_predict.md)
   has a new argument `n_cores` to predict models in parallel, which

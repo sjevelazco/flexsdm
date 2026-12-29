@@ -33,10 +33,10 @@ Evolution, 13(8) 1661–1669. <https://doi.org/10.1111/2041-210X.13874>
 
 ------------------------------------------------------------------------
 
-*List updated automatically on 2026-12-01 (188 publications; source:
+*List updated automatically on 2026-12-29 (197 publications; source:
 OpenAlex).*
 
-## 2026 (n = 69)
+## 2026 (n = 76)
 
 1.  Amaro, G.C., Nascimento, V.G.D., Evaristo, A.B., et al. (2026).
     Impact of Climate Change on the Potential Distribution of Macaúba
@@ -48,297 +48,330 @@ OpenAlex).*
     narrowly distributed and critically endangered butterfly.
     *Conservation Science and Practice*, 8(8), e70343.
     <https://doi.org/10.1111/csp2.70343>
-3.  Azevedo, M.L.D., Amaro, G.C., Görgens, E.B., et al. (2026). Modeling
+3.  Anselmo, L., Pollo, A., Caprio, E., et al. (2026). High conservation
+    value of small alpine wetlands: rediscovery and high-resolution
+    mapping of the southernmost known population of the EU-protected
+    snail Vertigo genesii. *Journal for Nature Conservation*, 127525.
+    <https://doi.org/10.1016/j.jnc.2026.127525>
+4.  Azevedo, M.L.D., Amaro, G.C., Görgens, E.B., et al. (2026). Modeling
     Climate Change Impacts on a Socioeconomically Vital Plant: The Case
     of Comanthera elegans (Goldenfoot Flower). *Ecology and Evolution*,
     16(1), e72031. <https://doi.org/10.1002/ece3.72031>
-4.  Backus, G.A., Rose, M.B., Velazco, S.J.E., et al. (2026). Substitute
+5.  Backus, G.A., Rose, M.B., Velazco, S.J.E., et al. (2026). Substitute
     oaks: Modeling human-assisted dispersal of climate-threatened
     foundation species. *Biological Conservation*, 324, 112150.
     <https://doi.org/10.1016/j.biocon.2026.112150>
-5.  Barbosa, R.V., Schuster, J.M., Godwin, S.C., et al. (2026).
+6.  Barbosa, R.V., Schuster, J.M., Godwin, S.C., et al. (2026).
     Substrate limitation and environmental heterogeneity shape kelp
     habitat distribution in a complex coastal landscape. *Marine Ecology
     Progress Series*, 793, 1–21. <https://doi.org/10.3354/meps15224>
-6.  Barros, E.C.D., Cordeiro, S.G., Santos, E.D.S., et al. (2026).
+7.  Barros, E.C.D., Cordeiro, S.G., Santos, E.D.S., et al. (2026).
     Climate Change Drives Divergent Range Dynamics and Increasing
     Spatial Overlap in Neotropical Copaifera Species. *Plants*,
     15(23), 3686. <https://doi.org/10.3390/plants15233686>
-7.  Bedrij, N.A., Montti, L.F., Keller, H.A., et al. (2026). Beyond
+8.  Bedrij, N.A., Montti, L.F., Keller, H.A., et al. (2026). Beyond
     protected areas: The synergistic role of forest territorial planning
     in safeguarding tree diversity. *Biological Conservation*,
     321, 111982. <https://doi.org/10.1016/j.biocon.2026.111982>
-8.  Bomfim, F.D.S., Diele‐Viegas, L.M., Almeida, T.S., et al. (2026).
+9.  Bomfim, F.D.S., Diele‐Viegas, L.M., Almeida, T.S., et al. (2026).
     Predicting the future of the Caatinga endemic Melocactus
     pachyacanthus under climate and anthropogenic landscape changes.
     *Discover Ecology*, 2(1), 25.
     <https://doi.org/10.1007/s44396-026-00042-z>
-9.  Buck, R.C., Butterfield, H.S., Hiroyasu, E.H.T., et al. (2026).
+10. Buck, R.C., Butterfield, H.S., Hiroyasu, E.H.T., et al. (2026).
     Applying Both Landscape Genomic and Ecological Niche Model
     Predictions to Inform Conservation Strategies of a California
     Foundational Oak Species. *Molecular Ecology*, 35(7), e70322.
     <https://doi.org/10.1111/mec.70322>
-10. Carvalho, R.G.G.D., Fraga, C.N.D., Moura, M.R., et al. (2026).
+11. Carvalho, R.G.G.D., Fraga, C.N.D., Moura, M.R., et al. (2026).
     Environmental variation is related to morphotype differentiation in
     a Brunfelsia (Solanaceae) complex. *Annals of Botany*, mcag271.
     <https://doi.org/10.1093/aob/mcag271>
-11. Chávez-Hernández, M.G., Barreiro, P.G., White, J.D., et al. (2026).
+12. Carvalho, A.E.F.B.D. (2026). Flora do Maranhão e Mudanças
+    Climáticas: criação de um databank de espécies arbóreas para
+    modelagem de distribuição de espécies e nichos ecológicos nos biomas
+    Amazônia, Cerrado e Caatinga, no contexto multidimensional de
+    mudanças climáticas, como estratégia de Conservação e
+    Desenvolvimento Sustentável. *Zenodo (CERN European Organization for
+    Nuclear Research)*. <https://doi.org/10.5281/zenodo.23546416>
+13. Chávez-Hernández, M.G., Barreiro, P.G., White, J.D., et al. (2026).
     Prioritising native flora and geographic areas for ex situ
     conservation in the Sonoran Desert. *Botanical Sciences*, 104(4),
     977–993. <https://doi.org/10.17129/botsci.3874>
-12. Coelho, F.D.A., Amaro, G.C., Batista, A.C., et al. (2026).
+14. Coelho, F.D.A., Amaro, G.C., Batista, A.C., et al. (2026).
     Predicting global habitat suitability and invasion risks of the red
     gum lerp psyllid Glycaspis brimblecombei under current and future
     climates. *Agricultural and Forest Entomology*.
     <https://doi.org/10.1111/afe.70076>
-13. Copoț, O., Lõhmus, A. (2026). Assessment of multiple outcomes of
+15. Copoț, O., Lõhmus, A. (2026). Assessment of multiple outcomes of
     habitat models can significantly affect conservation decisions for
     threatened species. *Scientific Reports*, 16(1), 5860.
     <https://doi.org/10.1038/s41598-026-35987-4>
-14. Copoț, O., Runnel, K., Lõhmus, A. (2026). Where to improve the
+16. Copoț, O., Runnel, K., Lõhmus, A. (2026). Where to improve the
     European protected areas network to represent threatened fungi?
     *iScience*, 29(11), 117758.
     <https://doi.org/10.1016/j.isci.2026.117758>
-15. Dajil, J.E., Block, C., Vega, L.E., et al. (2026). Vulnerability of
+17. Dajil, J.E., Block, C., Vega, L.E., et al. (2026). Vulnerability of
     Pampean Coastal Lizards to Global Change: Divergent Responses of
     Endemic Specialists and Widespread Generalists. *Biology*,
     15(14), 1152. <https://doi.org/10.3390/biology15141152>
-16. Demır, M.A., Kabalak, M. (2026). Predicting habitat suitability of
+18. Demır, M.A., Kabalak, M. (2026). Predicting habitat suitability of
     selected Meloidae species and future potential refugia: A case study
     from inner Western Anatolia. *Insect Conservation and Diversity*,
     19(5), 1185–1202. <https://doi.org/10.1111/icad.70092>
-17. Eisawi, K.A.E., Rija, A.A. (2026). The influence of climate change
+19. Eisawi, K.A.E., Rija, A.A. (2026). The influence of climate change
     on bird distribution patterns and conservation priorities.
     *Environmental Research*, 308(Pt 1), 125552.
     <https://doi.org/10.1016/j.envres.2026.125552>
-18. Faggion, S., Júnior, P.D.M., Machado-Filho, C.H.G., et al. (2026).
+20. Eller, J.A., Gold, K.M., Emery, S.E. (2026). High regional variation
+    of spotted lanternfly suitability in New York wine‐growing regions
+    signals uneven vineyard risk. *Ecosphere*, 17(12), e70878.
+    <https://doi.org/10.1002/ecs2.70878>
+21. Faggion, S., Júnior, P.D.M., Machado-Filho, C.H.G., et al. (2026).
     Protected areas may fail in maintaining suitable ranges of
     threatened species: A habitat-association approach for Brazilian
     Savanna bird species. *Basic and Applied Ecology*, 94, 34–43.
     <https://doi.org/10.1016/j.baae.2026.05.007>
-19. Ferreira, M.L., Oliveira, G.S.D., Andrade, A.M.D., et al. (2026).
+22. Ferreira, M.L., Oliveira, G.S.D., Andrade, A.M.D., et al. (2026).
     Modeling the current and future potential distribution of
     Leptoglossus zonatus (Hemiptera: Coreidae) under climate change
     scenarios. *International Journal of Tropical Insect Science*,
     46(5), 4005–4017. <https://doi.org/10.1007/s42690-026-01997-y>
-20. Ferreiro, A.M., Poljak, S., Plum, L., et al. (2026). At the edge of
+23. Ferreiro, A.M., Poljak, S., Plum, L., et al. (2026). At the edge of
     the burrow: The mitochondrial genetic structure and range dynamics
     of the yellow armadillo Euphractus sexcinctus in southern South
     America. *Journal of Mammalian Evolution*, 33(1), 8.
     <https://doi.org/10.1007/s10914-026-09812-8>
-21. Fonteyn, W., Serra-Diaz, J.M., Muys, B., et al. (2026). Revealing
+24. Fonteyn, W., Serra-Diaz, J.M., Muys, B., et al. (2026). Revealing
     Uncertainty From Past Range Shifts in Species Distribution
     Modelling. *Journal of Biogeography*, 53(3), e70195.
     <https://doi.org/10.1111/jbi.70195>
-22. Fourcade, Y., Gabriac, Q., Dupont, L., et al. (2026). Niche overlap
+25. Fourcade, Y., Gabriac, Q., Dupont, L., et al. (2026). Niche overlap
     between native and introduced earthworms in the tropical island of
     Martinique. *Biodiversity and Conservation*, 35(12), 282.
     <https://doi.org/10.1007/s10531-026-03472-z>
-23. Giri, S., Pradhan, P. (2026). Beyond the obvious: insights into the
+26. Giri, S., Pradhan, P. (2026). Beyond the obvious: insights into the
     diversity and ecological niche of the Myxomycetes in temperate
     forests of Eastern Himalaya. *Studies in Fungi*, 11(1), 0.
     <https://doi.org/10.48130/sif-0026-0007>
-24. Gomes, L.B., Moraes, K.F.D., Almeida, S.M., et al. (2026). Climate
+27. Gomes, L.B., Moraes, K.F.D., Almeida, S.M., et al. (2026). Climate
     Change and Habitat Loss Threaten Taxonomic and Functional Diversity
     of Endemic Primates in South America. *Journal of Biogeography*,
     53(11), e70409. <https://doi.org/10.1111/jbi.70409>
-25. Gordon, D., Lewison, R.L., Botta, R., et al. (2026). Sympatry
+28. Gordon, D., Lewison, R.L., Botta, R., et al. (2026). Sympatry
     Increases Predation Risk for an Endangered Ungulate. *Ecology and
     Evolution*, 16(8), e74160. <https://doi.org/10.1002/ece3.74160>
-26. hesabi, A., Alavi, S.J., Esmailzadeh, O. (2026). Machine learning
+29. Hesabi, A., Alavi, S.J., Esmailzadeh, O. (2026). Machine learning
     meets ecology: XGBoost-based prediction of endangered species
     habitats using multi-source environmental data. *Environmental
     Monitoring and Assessment*, 198(8), 855.
     <https://doi.org/10.1007/s10661-026-15694-3>
-27. Holcomb, K.M., Dunford, J.C., Connelly, C.R. (2026). Estimated
+30. Holcomb, K.M., Dunford, J.C., Connelly, C.R. (2026). Estimated
     suitability distribution for Culicoides (Haematomyidium) paraensis
     (Diptera: Ceratopogonidae) in the contiguous United States and
     associated Caribbean territories. *Journal of Medical Entomology*,
     63(2), tjag038. <https://doi.org/10.1093/jme/tjag038>
-28. Huber, B.A., Meng, G., Král, J., et al. (2026). Ninetine spiders in
+31. Huber, B.A., Meng, G., Král, J., et al. (2026). Ninetine spiders in
     Brazilian Caatinga and Cerrado: revision of Kambiwa and description
     of Sertana gen. nov. (Araneae, Pholcidae), with analyses of
     predicted range shifts due to climate change. *European Journal of
     Taxonomy*, 1054. <https://doi.org/10.5852/ejt.2026.1054.3276>
-29. Issaly, E.A., Ferreiro, A.M., Baranzelli, M.C., et al. (2026).
+32. Issaly, E.A., Ferreiro, A.M., Baranzelli, M.C., et al. (2026).
     Climate-driven potential distribution of the invasive tree tobacco
     and its overlap with biodiversity conservation areas worldwide.
     *Perspectives in Ecology and Conservation*, 24(2), 175–181.
     <https://doi.org/10.1016/j.pecon.2026.02.002>
-30. Jansen, L.S.S., Brewer, R.E., Caujapé‐Castells, J., et al. (2026).
+33. Jansen, L.S.S., Brewer, R.E., Caujapé‐Castells, J., et al. (2026).
     Climatic Seasonality and Topographic Complexity Shape Canary Islands
     Plant Growth Form Distributions. *Journal of Plant Ecology*,
     rtag240. <https://doi.org/10.1093/jpe/rtag240>
-31. julien, E., Santos, C., Marques, T.A., et al. (2026). Projecting
+34. Julien, E., Santos, C., Marques, T.A., et al. (2026). Projecting
     biodiversity change to support climate-smart ocean planning in
     Portugal. *npj Ocean Sustainability*, 5(1), 52.
     <https://doi.org/10.1038/s44183-026-00216-y>
-32. Lima, M.D.C., Peres, C.A., Araújo, H.F.P.D. (2026). Endemic bird
+35. Lima, M.D.C., Peres, C.A., Araújo, H.F.P.D. (2026). Endemic bird
     species are far more threatened than previously thought across the
     semiarid Caatinga dry forest domain. *Biological Conservation*,
     315, 111690. <https://doi.org/10.1016/j.biocon.2025.111690>
-33. Liu, X., Jiang, X., Chen, C., et al. (2026). The invasive woodwasp
+36. Liu, X., Jiang, X., Chen, C., et al. (2026). The invasive woodwasp
     Sirex noctilio Fabricius threatens pine forest carbon storage in
-    China under climate change. *Trees Forests and People*, 26, 101337.
+    China under climate change. *Trees, Forests and People*, 26, 101337.
     <https://doi.org/10.1016/j.tfp.2026.101337>
-34. Madhavan, A.P., Bhat, K., Kasinathan, S., et al. (2026).
+37. Madhavan, A.P., Bhat, K., Kasinathan, S., et al. (2026).
     Distribution models predict climate-related range alteration or
     extinction of eleven threatened tropical rainforest trees in the
     Western Ghats. *Journal of Biosciences*, 51(4), 43.
     <https://doi.org/10.1007/s12038-026-00622-x>
-35. Magee, C., Rose, M.B., Franklin, J., et al. (2026). Supporting
+38. Magee, C., Rose, M.B., Franklin, J., et al. (2026). Supporting
     Tribal resilience in Southern California through plant vulnerability
-    assessment. *Earth stewardship.*, 3(2), e70044.
+    assessment. *Earth Stewardship*, 3(2), e70044.
     <https://doi.org/10.1002/eas2.70044>
-36. Mahananda, P., Bhuyan, A., Pegu, R., et al. (2026). Impact of
+39. Mahananda, P., Bhuyan, A., Pegu, R., et al. (2026). Impact of
     climate change on environmental niche dynamics of resident and
     migratory ducks in the Eastern Himalayan wintering grounds.
     *Scientific Reports*, 16(1), 36068.
     <https://doi.org/10.1038/s41598-026-74143-w>
-37. Marques, T.M.S., Freitas-Oliveira, R., Jardim, L., et al. (2026).
+40. Marques, T.M.S., Freitas-Oliveira, R., Jardim, L., et al. (2026).
     Regions of Climatic Stability for Neotropical Primates. *Mammal
     Review*, 56(1), e70025. <https://doi.org/10.1111/mam.70025>
-38. Montti, L.F., Gasparri, I., Trumper, A., et al. (2026).
+41. Mishra, A.P., Blanco, J.A., Sarkar, M.S., et al. (2026). Reliance on
+    default parameters in MaxEnt is common in plant distribution
+    modelling: examples from India. *Ecological Modelling*, 525, 111973.
+    <https://doi.org/10.1016/j.ecolmodel.2026.111973>
+42. Montti, L.F., Gasparri, I., Trumper, A., et al. (2026).
     Disentangling conservation asymmetries through socio‐economic
     transboundary factors across the Alto Paraná Atlantic Forest of
     South America. *People and Nature*, 8(5), 1328–1348.
     <https://doi.org/10.1002/pan3.70291>
-39. Munguía-Prieto, S., Valenzuela‐Quiñonez, F., Pliego-Cárdenas, R., et
+43. Munguía-Prieto, S., Valenzuela‐Quiñonez, F., Pliego-Cárdenas, R., et
     al. (2026). Projected habitat suitability shifts and ecological
     vulnerability of Octopus mimus (Gould, 1852) under climate change
     scenarios in the Eastern Pacific. *Regional Studies in Marine
     Science*, 103, 105559. <https://doi.org/10.1016/j.rsma.2026.105559>
-40. Ni, M., Atkinson, J., Lundgren, E.J., et al. (2026). Native and
+44. Ni, M., Atkinson, J., Lundgren, E.J., et al. (2026). Native and
     Alien Ungulates in North America: Potential for Restoring Herbivore
     Diversity and Functions. *Global Ecology and Biogeography*, 35(1),
     e70192. <https://doi.org/10.1111/geb.70192>
-41. Omer, A., Dullinger, S., Wessely, J., et al. (2026). The global
+45. Oliveira, A.C.D., Zwiener, V.P., Antonio, A.I., et al. (2026).
+    Tree‐Association Dependency Reshapes Future Climate Suitability
+    Projections for a Specialist Bird. *Ecology and Evolution*, 16(12),
+    e74940. <https://doi.org/10.1002/ece3.74940>
+46. Omer, A., Dullinger, S., Wessely, J., et al. (2026). The global
     geography of plant invasion risk under future climate and land-use
     changes. *Nature Ecology & Evolution*, 10(5), 952–960.
     <https://doi.org/10.1038/s41559-026-03040-2>
-42. Papežík, P., Rusinko, A., Sarı, İ., et al. (2026). Future Climate
+47. Papežík, P., Rusinko, A., Sarı, İ., et al. (2026). Future Climate
     Change and Bioclimatic Suitability of Two Endemic Balkan Water
     Frogs. *Diversity and Distributions*, 32(9), e70246.
     <https://doi.org/10.1111/ddi.70246>
-43. Pasipanodya, E.V., Zvidzai, M., Mawere, K.K., et al. (2026).
+48. Pasipanodya, E.V., Zvidzai, M., Mawere, K.K., et al. (2026).
     Spatio-temporal variation in habitat suitability of Southern giraffe
     (Giraffa giraffa) under long-term environmental change in Hwange
     National Park, Zimbabwe. *Environmental Monitoring and Assessment*,
     198(2), 116. <https://doi.org/10.1007/s10661-025-14938-y>
-44. Rahimi, E., Jung, C. (2026). Climate Change May Expand Geographic
+49. Rahimi, E., Jung, C. (2026). Climate Change May Expand Geographic
     Distribution of Asian Butterflies Despite Climatic Niche
     Contraction. *Insects*, 17(7), 683.
     <https://doi.org/10.3390/insects17070683>
-45. Rahimi, E., Jung, C. (2026). How can we incorporate species
+50. Rahimi, E., Jung, C. (2026). How can we incorporate species
     interactions into SDM-based climate change modelling? *Community
     Ecology*, 27(3), 769–779.
     <https://doi.org/10.1007/s42974-026-00330-4>
-46. Rahimi, E. (2026). What are the key bioclimatic variables shaping
+51. Rahimi, E. (2026). What are the key bioclimatic variables shaping
     bees’ distribution globally? *Community Ecology*, 27(3), 589–598.
     <https://doi.org/10.1007/s42974-026-00343-z>
-47. Rangel, C., Weber, M.M. (2026). Improving the Prediction of Treefrog
+52. Rangel, C., Weber, M.M. (2026). Improving the Prediction of Treefrog
     Species Vulnerability to Climate Change: The Role of Abundance.
     *Journal of Biogeography*, 53(7), e70289.
     <https://doi.org/10.1111/jbi.70289>
-48. Reatini, B., Torres, M.D.L., Vision, T. (2026). Local exclusion and
+53. Reatini, B., Torres, M.D.L., Vision, T. (2026). Local exclusion and
     regional decline of an endemic Galápagos tree species (Psidium
     galapageium Hook.) by an invasive relative (P. guajava L.).
     *Biological Journal of the Linnean Society*, 149(2), blag070.
     <https://doi.org/10.1093/biolinnean/blag070>
-49. Romera‐Romera, D., Berjano, R., Estrella, M.D.L., et al. (2026).
+54. Romera‐Romera, D., Berjano, R., Estrella, M.D.L., et al. (2026).
     Ecological differentiation in Pinus nigra subspecies predicts
     differential responses to climate change. *European Journal of
     Forest Research*, 145(2), 31.
     <https://doi.org/10.1007/s10342-025-01868-0>
-50. Ronquillo, C., Stropp, J., Hortal, J. (2026). Data curation on
+55. Ronquillo, C., Stropp, J., Hortal, J. (2026). Data curation on
     species occurrence records placed in unrecognized distributions
     shapes our understanding of plant bioclimatic niches. *Biodiversity
     Informatics*, 20(2). <https://doi.org/10.17161/bi.v20i2.24925>
-51. Rose, M.B., Velazco, S.J.E., Regan, H.M., et al. (2026).
+56. Rose, M.B., Velazco, S.J.E., Regan, H.M., et al. (2026).
     Species‐Specific Responses to Multiple Climatic Variables Predict
     Diverging Locations of Future Climate Change Refugia. *Diversity and
     Distributions*, 32(2), e70158. <https://doi.org/10.1111/ddi.70158>
-52. Salariato, D.L., Zuloaga, F.O. (2026). Uneven impacts of climate
+57. Salariato, D.L., Zuloaga, F.O. (2026). Uneven impacts of climate
     change on angiosperm diversity across the South American Temperate
-    Grasslands biome. *Perspectives in Plant Ecology Evolution and
+    Grasslands biome. *Perspectives in Plant Ecology, Evolution and
     Systematics*, 71, 125935.
     <https://doi.org/10.1016/j.ppees.2026.125935>
-53. Santos, A., Payne, R., Branco, M., et al. (2026). Differing effects
+58. Santos, A., Payne, R., Branco, M., et al. (2026). Differing effects
     of climate change on wild bee nesting groups across Europe.
     *Ecological Informatics*, 97, 103902.
     <https://doi.org/10.1016/j.ecoinf.2026.103902>
-54. Silva, I.S.M.P.D., Leão, C.L.F., Pires, P.V.B., et al. (2026).
+59. Schipanski, H.J., Perroni, L.B., Sguario, C.F., et al. (2026).
+    Ensemble learning in ecological niche modeling of the Siderastrea
+    (Cnidaria:Scleractinia) Atlantic complex: an information theory
+    approach. *Ecography*, e08616. <https://doi.org/10.1002/ecog.08616>
+60. Silva, I.S.M.P.D., Leão, C.L.F., Pires, P.V.B., et al. (2026).
     Species Distribution Models Reveal the Resilience of Protected Areas
     for Conserving an Endemic Amazonian Canid. *Animal Conservation*,
     29(5), 606–613. <https://doi.org/10.1111/acv.70065>
-55. Silva, R.S., Amaro, G.C., Fidelis, E.G., et al. (2026). Economic
+61. Silva, R.S.D., Amaro, G.C., Fidelis, E.G., et al. (2026). Economic
     importance and risk assessment of Tagosodes orizicolus (rice
     delphacid) occurrence in rice‐producing areas in Brazil. *Pest
     Management Science*. <https://doi.org/10.1002/ps.71509>
-56. Silvestro, D., Goria, S., Rau, E., et al. (2026). Using Artificial
+62. Silvestro, D., Goria, S., Rau, E., et al. (2026). Using Artificial
     Intelligence to Optimize Ecological Restoration for Climate and
     Biodiversity. *Global Change Biology*, 32(11), e71165.
     <https://doi.org/10.1111/gcb.71165>
-57. Singhal, S., Grundler, M.R., Rivera, D., et al. (2026). The
+63. Singhal, S., Grundler, M.R., Rivera, D., et al. (2026). The
     evolutionary origins of the parthenogenetic lizard Aspidoscelis
     tesselatus. *Journal of Heredity*, esag077.
     <https://doi.org/10.1093/jhered/esag077>
-58. Soilhi, Z., Fredj, S.B., Mekki, M. (2026). Abundance-based species
+64. Soilhi, Z., Fredj, S.B., Mekki, M. (2026). Abundance-based species
     distribution models inform management strategies of the invasive
     plant species Solanum elaeagnifolium Cav. in Tunisia. *European
     Journal of Agronomy*, 182, 128381.
     <https://doi.org/10.1016/j.eja.2026.128381>
-59. Soni, P., Hendy, A., Bottjer, D.J. (2026). ‘EcoCleanR’: enhancing
+65. Soni, P., Hendy, A.J., Bottjer, D.J. (2026). ‘EcoCleanR’: enhancing
     data quality of biogeographic ranges with application for marine
     invertebrates. *Ecography*, 2026(3), e08203.
     <https://doi.org/10.1002/ecog.08203>
-60. Sorboni, S.G., Ghahremaninejad, F., Hadipour, M., et al. (2026).
+66. Sorboni, S.G., Ghahremaninejad, F., Hadipour, M., et al. (2026).
     Projecting future climatic refugia for Fagus orientalis in the
     Hyrcanian ecoregion. *Journal for Nature Conservation*, 95, 127444.
     <https://doi.org/10.1016/j.jnc.2026.127444>
-61. Sousa‐Guedes, D., Gomes‐Pereira, J.N., Boavida-Portugal, J., et
+67. Sousa‐Guedes, D., Gomes‐Pereira, J.N., Boavida-Portugal, J., et
     al. (2026). Shifting Yet Persisting? Multiple Dimensions of Habitat
     Suitability Change in Northeast Atlantic Cetaceans. *Journal of
     Biogeography*, 53(9), e70360. <https://doi.org/10.1111/jbi.70360>
-62. Stefanidis, A., Kougioumoutzis, K., Kati, V.I. (2026). High
+68. Stefanidis, A., Kougioumoutzis, K., Kati, V.I. (2026). High
     extinction risk for range-restricted Orthoptera in Mediterranean
     mountains under climate and land-use change. *Journal of Insect
     Conservation*, 30(6), 109.
     <https://doi.org/10.1007/s10841-026-00842-4>
-63. Syphard, A.D., Rustigian‐Romsos, H., Franco, D.F.D., et al. (2026).
+69. Syphard, A.D., Rustigian‐Romsos, H., Franco, D.F.D., et al. (2026).
     Lessons learned using species’ distribution models for conservation
     planning in the Golden Gate Biosphere reserve. *PLoS ONE*, 21(3),
     e0343037. <https://doi.org/10.1371/journal.pone.0343037>
-64. Szinwelski, N., Prasniewski, V.M., Vendruscolo, L.S.N., et
+70. Szinwelski, N., Prasniewski, V.M., Vendruscolo, L.S.N., et
     al. (2026). Spatial distribution, habitat suitability, and threat
     status of Diponthus crassus (Orthoptera: Romaleidae: Romaleini).
     *Journal of Insect Conservation*, 30(4), 57.
     <https://doi.org/10.1007/s10841-026-00790-z>
-65. Tang, C.Q., Matsui, T., Shitara, T., et al. (2026). Eastern and
+71. Tang, C.Q., Matsui, T., Shitara, T., et al. (2026). Eastern and
     southern Asian gymnosperms are doomed to extinction under climate
     change. *Communications Earth & Environment*, 7(1), 694.
     <https://doi.org/10.1038/s43247-026-03759-7>
-66. Tytar, V. (2026). Range expansion of the golden jackal (Canis
+72. Tytar, V. (2026). Range expansion of the golden jackal (Canis
     aureus) in Europe. *Theriologia Ukrainica*, 31, 143–156.
     <https://doi.org/10.53452/tu3112>
-67. WANG, Z., WANG, Q., ZHOU, Y., et al. (2026). Identification and
+73. WANG, Z., WANG, Q., ZHOU, Y., et al. (2026). Identification and
     Prioritization of Climate-Adaptive Types for Territorial Ecological
     Restoration Zone in the Chengdu-Chongqing Urban Agglomeration.
     *Landscape Architecture*, 33(3), 12–22.
     <https://doi.org/10.3724/j.fjyl.la20250650>
-68. Westphalen, M.C., Martins-Cunha, K., Alves-Silva, G., et al. (2026).
+74. Westphalen, M.C., Martins-Cunha, K., Alves-Silva, G., et al. (2026).
     An announced tragedy: climate-driven habitat loss for the critically
     endangered Wrightoporia araucariae (Basidiomycota, Russulales).
     *Fungal ecology*, 82, 101515.
     <https://doi.org/10.1016/j.funeco.2026.101515>
-69. Zhang, Y., Huang, W., Dong, Y., et al. (2026). A Framework Combining
+75. Zárate, E., Wallis, C.I., Santillán, V.E., et al. (2026).
+    Remotely-sensed vegetation and habitat structure can serve as
+    suitable surrogates to predict the distribution of a micro-endemic
+    bird species. *Erdkunde*, 80(2), 137–157.
+    <https://doi.org/10.3112/erdkunde.2026.02.04>
+76. Zhang, Y., Huang, W., Dong, Y., et al. (2026). A Framework Combining
     Environmental Stratification and Ensemble Artificial Neural Networks
     for Mapping the Spatial Distribution of Grassland Caterpillars on
     the Qinghai–Tibetan Plateau. *IEEE Journal of Selected Topics in
     Applied Earth Observations and Remote Sensing*, 19, 31714–31729.
     <https://doi.org/10.1109/jstars.2026.3731638>
 
-## 2025 (n = 51)
+## 2025 (n = 52)
 
 1.  Alves‐Ferreira, G., Vancine, M.H., Mota, F.M.M., et al. (2025). From
     Hot to Cold Spots: Climate Change is Projected to Modify Diversity
@@ -455,7 +488,7 @@ OpenAlex).*
     cross-validation of spatio-temporal models for Species Distribution
     Modeling. *Ecological Informatics*, 92, 103521.
     <https://doi.org/10.1016/j.ecoinf.2025.103521>
-27. Kougioumoutzis, K., Kokkoris, I., Trigas, P., et al. (2025).
+27. Kougioumoutzis, K., Kokkoris, I.P., Trigas, P., et al. (2025).
     Projected Impacts of Climate and Land Use Change on Endemic Plant
     Distributions in a Mediterranean Island Hotspot: The Case of Evvia
     (Aegean, Greece). *Climate*, 13(5), 100.
@@ -510,12 +543,12 @@ OpenAlex).*
     Exploring their contribution to Colombian snakes. *Perspectives in
     Ecology and Conservation*, 23(2), 110–120.
     <https://doi.org/10.1016/j.pecon.2025.04.002>
-39. Rahimi, E., Jung, C. (2025). Exploring Climate-Driven Mismatches
-    Between Pollinator-Dependent Crops and Honeybees in Asia. *Biology*,
-    14(3), 234. <https://doi.org/10.3390/biology14030234>
-40. Rahimi, E., Jung, C. (2025). Investigating the Spatial Biases and
+39. Rahimi, E., Jung, C. (2025). Investigating the Spatial Biases and
     Temporal Trends in Insect Pollinator Occurrence Data on GBIF.
     *Insects*, 16(8), 769. <https://doi.org/10.3390/insects16080769>
+40. Rahimi, E., Jung, C. (2025). Exploring Climate-Driven Mismatches
+    Between Pollinator-Dependent Crops and Honeybees in Asia. *Biology*,
+    14(3), 234. <https://doi.org/10.3390/biology14030234>
 41. Rahimi, E., Jung, C. (2025). Mapping co-occurrence dynamics between
     crops and honeybees under climate change in North America.
     *Community Ecology*, 26(3), 489–499.
@@ -557,17 +590,21 @@ OpenAlex).*
     distribution modelling analysis of Rafflesia pricei (Rafflesiaceae),
     a parasitic flowering plant endemic to Borneo. *Geo&Bio*, 2025(27),
     215–233. <https://doi.org/10.53452/gb2717>
-50. Withers, A.J., Croft, S., Budgey, R., et al. (2025). Modelling
+50. Walsh, M., Webb, C.E., Brookes, V.J. (2025). Landscapes associated
+    with Japanese encephalitis virus in Australia reflect the functional
+    biogeography of waterbirds. *Ecosphere*, 16(10), e70404.
+    <https://doi.org/10.1002/ecs2.70404>
+51. Withers, A.J., Croft, S., Budgey, R., et al. (2025). Modelling
     vector and host distributions to inform potential disease risk: A
     case study of West Nile virus in the United Kingdom. *Medical and
     Veterinary Entomology*, 39(4), 842–862.
     <https://doi.org/10.1111/mve.12825>
-51. Zhang, Z., Kass, J.M., Bede‐Fazekas, Á., et al. (2025). Differences
+52. Zhang, Z., Kass, J.M., Bede‐Fazekas, Á., et al. (2025). Differences
     in predictions of marine species distribution models based on expert
     maps and opportunistic occurrences. *Conservation Biology*, 39(4),
     e70015. <https://doi.org/10.1111/cobi.70015>
 
-## 2024 (n = 51)
+## 2024 (n = 52)
 
 1.  Aidoo, O.F., Amaro, G.C., Souza, P.G.C., et al. (2024). Climate
     change impacts on worldwide ecological niche and invasive potential
@@ -576,8 +613,8 @@ OpenAlex).*
 2.  Anselmo, L. (2024). Distribuzione, ecologia e conservazione della
     cavalletta di greto Chorthippus (Glyptobothrus) pullus
     (Philippi, 1830) (Orthoptera, Acrididae) in alta Valle d’Aosta.
-    *Institutional Research Information System University of Turin
-    (University of Turin)*, 78.
+    *Revue Valdôtaine d’Histoire Naturelle*, 78, 95–109.
+    <https://doi.org/10.83405/rvhn.078.05>
 3.  Bayraktarov, E., Low‐Choy, S., Singh, A.R., et al. (2024).
     EcoCommons Australia virtual laboratories with cloud computing:
     Meeting diverse user needs for ecological modeling and
@@ -636,7 +673,7 @@ OpenAlex).*
     higher standards in species distribution modeling by leveraging the
     diversity of available software. *Ecography*, 2025(2), e07346.
     <https://doi.org/10.1111/ecog.07346>
-16. Kougioumoutzis, K., Tsakiri, M., Kokkoris, I., et al. (2024).
+16. Kougioumoutzis, K., Tsakiri, M., Kokkoris, I.P., et al. (2024).
     Assessing the Vulnerability of Medicinal and Aromatic Plants to
     Climate and Land-Use Changes in a Mediterranean Biodiversity
     Hotspot. *Land*, 13(2), 133. <https://doi.org/10.3390/land13020133>
@@ -685,106 +722,111 @@ OpenAlex).*
     Modelling the synergistic effects of climate and land-use change in
     Peloponnese, Greece. *The Science of The Total Environment*,
     947, 174622. <https://doi.org/10.1016/j.scitotenv.2024.174622>
-27. Rahimi, E., Jung, C. (2024). Global Trends in Climate Suitability of
+27. Pulido, K.G.R. (2024). Sobre las áreas protegidas y otras medidas
+    efectivas de conservación basadas en áreas. Explorando sus aportes
+    para la conservación de la biodiversidad con base a las serpientes
+    colombianas. *UNILA Institutional Repository (Federal University for
+    Latin American Integration)*.
+28. Rahimi, E., Jung, C. (2024). Global Trends in Climate Suitability of
     Bees: Ups and Downs in a Warming World. *Insects*, 15(2), 127.
     <https://doi.org/10.3390/insects15020127>
-28. Rahimi, E., Jung, C. (2024). A Global Estimation of Potential
-    Climate Change Effects on Pollinator-Dependent Crops. *Agricultural
-    Research*, 14(4), 812–822.
-    <https://doi.org/10.1007/s40003-024-00802-x>
 29. Rahimi, E., Dong, P., Ahmadzadeh, F., et al. (2024). Assessing
     climate change threats to biodiversity and protected areas of Iran.
     *European Journal of Wildlife Research*, 70(5), 89.
     <https://doi.org/10.1007/s10344-024-01842-y>
-30. Rahimi, E., Jung, C. (2024). A New SDM-Based Approach for Assessing
+30. Rahimi, E., Jung, C. (2024). A Global Estimation of Potential
+    Climate Change Effects on Pollinator-Dependent Crops. *Agricultural
+    Research*, 14(4), 812–822.
+    <https://doi.org/10.1007/s40003-024-00802-x>
+31. Rahimi, E., Jung, C. (2024). A New SDM-Based Approach for Assessing
     Climate Change Effects on Plant–Pollinator Networks. *Insects*,
     15(11), 842. <https://doi.org/10.3390/insects15110842>
-31. Rahimi, E., Jung, C. (2024). A global evaluation of urban
+32. Rahimi, E., Jung, C. (2024). A global evaluation of urban
     agriculture potential for pollinator‐dependent crops in major
     cities. *Urban Agriculture & Regional Food Systems*, 9(1), e20058.
     <https://doi.org/10.1002/uar2.20058>
-32. Rahimi, E., Jung, C. (2024). Identifying pollinator‐friendly sites
-    within urban green spaces for sustainable urban agriculture.
-    *Journal of Sustainable Agriculture and Environment*, 3(3), e12109.
-    <https://doi.org/10.1002/sae2.12109>
 33. Rahimi, E., Jung, C. (2024). Spatial Overlap Between Bees and
     Pollinator‐Dependent Crops in Europe and North America. *Journal of
     Sustainable Agriculture and Environment*, 3(4), e270021.
     <https://doi.org/10.1002/sae2.70021>
-34. Rahimi, E., Dong, P., Ahmadzadeh, F. (2024). Assessing climate niche
-    similarity between persian fallow deer (Dama mesopotamica) areas in
-    Iran. *BMC Ecology and Evolution*, 24(1), 93.
-    <https://doi.org/10.1186/s12862-024-02281-8>
+34. Rahimi, E., Jung, C. (2024). Identifying pollinator‐friendly sites
+    within urban green spaces for sustainable urban agriculture.
+    *Journal of Sustainable Agriculture and Environment*, 3(3), e12109.
+    <https://doi.org/10.1002/sae2.12109>
 35. Rahimi, E., Jung, C. (2024). Estimating potential climate change
     effects on pollinating insects: A multi‐taxa study in the Republic
     of Korea. *Entomological Research*, 54(12), e70010.
     <https://doi.org/10.1111/1748-5967.70010>
-36. Ramírez‐Arce, D.G., Ochoa‐Ochoa, L.M., Lira‐Noriega, A., et
+36. Rahimi, E., Dong, P., Ahmadzadeh, F. (2024). Assessing climate niche
+    similarity between persian fallow deer (Dama mesopotamica) areas in
+    Iran. *BMC Ecology and Evolution*, 24(1), 93.
+    <https://doi.org/10.1186/s12862-024-02281-8>
+37. Ramírez‐Arce, D.G., Ochoa‐Ochoa, L.M., Lira‐Noriega, A., et
     al. (2024). Reptile Diversity Patterns Under Climate and Land Use
     Change Scenarios in a Subtropical Montane Landscape in Mexico.
     *Journal of Biogeography*, 52(1), 108–121.
     <https://doi.org/10.1111/jbi.15017>
-37. Reis, K.H.D.B., Picanço, M.M., Pereira, P.S., et al. (2024). Mapping
+38. Reis, K.H.D.B., Picanço, M.M., Pereira, P.S., et al. (2024). Mapping
     the potential distribution and invasion risk of Watermelon mosaic
     virus using MaxEnt ecological niche modeling. *Theoretical and
     Applied Climatology*, 156(1), 45.
     <https://doi.org/10.1007/s00704-024-05289-8>
-38. Rolph, S., Andrews, C., Carbone, D., et al. (2024). Prototype
+39. Rolph, S., Andrews, C., Carbone, D., et al. (2024). Prototype
     Digital Twin: Recreation and biodiversity cultural ecosystem
     services. *Research Ideas and Outcomes*, 10(e125450), e125450.
     <https://doi.org/10.3897/rio.10.e125450>
-39. Rose, M.B., Velazco, S.J.E., Regan, H.M., et al. (2024). Uncertainty
+40. Rose, M.B., Velazco, S.J.E., Regan, H.M., et al. (2024). Uncertainty
     in consensus predictions of plant species’ vulnerability to climate
     change. *Diversity and Distributions*, 30(8), e13898.
     <https://doi.org/10.1111/ddi.13898>
-40. Serra-Diaz, J.M., Borderieux, J., Maitner, B., et al. (2024).
-    occTest : An integrated approach for quality control of species
+41. Serra-Diaz, J.M., Borderieux, J., Maitner, B.S., et al. (2024).
+    occTest: An integrated approach for quality control of species
     occurrence data. *Global Ecology and Biogeography*, 33(7), e13847.
     <https://doi.org/10.1111/geb.13847>
-41. Shitara, T., Aihara, T., Momohara, A., et al. (2024). Are disjunct
+42. Shitara, T., Aihara, T., Momohara, A., et al. (2024). Are disjunct
     populations of Betula costata in the Japanese Archipelago glacial
     relict? An attempt at verification by species distribution modeling.
     *Ecological Research*, 40(4), 475–490.
     <https://doi.org/10.1111/1440-1703.12541>
-42. Soares, I.M.N. (2024). Padrões de diversidade, visitantes florais e
+43. Soares, I.M.N. (2024). Padrões de diversidade, visitantes florais e
     conservação das abelhas sem ferrão (Apidae: Meliponini) da Amazônia
     Legal. *UNILA Institutional Repository (Federal University for Latin
     American Integration)*.
-43. Somerville, R., MacNeil, C., Lee, F. (2024). Habitat suitability of
+44. Somerville, R., MacNeil, C., Lee, F. (2024). Habitat suitability of
     Aotearoa New Zealand for the recently invaded gold clam (Corbicula
     fluminea). *New Zealand Journal of Marine and Freshwater Research*,
     59(4), 762–779. <https://doi.org/10.1080/00288330.2024.2368856>
-44. Stefanidis, A., Kougioumoutzis, K., Zografou, K., et al. (2024).
+45. Stefanidis, A., Kougioumoutzis, K., Zografou, K., et al. (2024).
     Mitigating the extinction risk of globally threatened and endemic
     mountainous Orthoptera species: Parnassiana parnassica and
     Oropodisma parnassica. *Insect Conservation and Diversity*, 18(1),
     54–68. <https://doi.org/10.1111/icad.12784>
-45. Syphard, A.D., Velazco, S.J.E., Rose, M.B., et al. (2024). The
+46. Syphard, A.D., Velazco, S.J.E., Rose, M.B., et al. (2024). The
     importance of geography in forecasting future fire patterns under
     climate change. *Proceedings of the National Academy of Sciences*,
     121(32), e2310076121. <https://doi.org/10.1073/pnas.2310076121>
-46. Tytar, V., Kozynenko, I., Pupiņš, M., et al. (2024). Species
+47. Tytar, V., Kozynenko, I., Pupiņš, M., et al. (2024). Species
     Distribution Modeling of Ixodes ricinus (Linnaeus, 1758) Under
     Current and Future Climates, with a Special Focus on Latvia and
     Ukraine. *Climate*, 12(11), 184.
     <https://doi.org/10.3390/cli12110184>
-47. Tytar, V., Kozynenko, I., Navakatikyan, M. (2024). Modeling the
+48. Tytar, V., Kozynenko, I., Navakatikyan, M. (2024). Modeling the
     distribution of the proboscis monkey (Nasalis larvatus) in Sabah
     (Borneo) based on remotely sensed high-resolution global cloud
     dynamics. *Theriologia Ukrainica*, 2024(27), 103–111.
     <https://doi.org/10.53452/tu2711>
-48. Urban, D.L. (2024). Species Distribution Modeling. *Springer
+49. Urban, D.L. (2024). Species Distribution Modeling. *Springer
     eBooks*, 29–79. <https://doi.org/10.1007/978-3-031-72251-6_2>
-49. Vélez, D., Vivallo, F. (2024). Key areas for conserving and
+50. Vélez, D., Vivallo, F. (2024). Key areas for conserving and
     sustainably using oil-collecting bees (Apidae: Centridini,
     Tapinotaspidini, Tetrapediini) in the Americas. *Journal of Insect
     Conservation*, 28(6), 1247–1263.
     <https://doi.org/10.1007/s10841-024-00620-0>
-50. Xu, Q., Wang, X., Yi, J., et al. (2024). Bias correction in species
+51. Xu, Q., Wang, X., Yi, J., et al. (2024). Bias correction in species
     distribution models based on geographic and environmental
     characteristics. *Ecological Informatics*, 81, 102604.
     <https://doi.org/10.1016/j.ecoinf.2024.102604>
-51. Zhao, H., Xian, X., Yang, N., et al. (2024). A Proposed Coupling
+52. Zhao, H., Xian, X., Yang, N., et al. (2024). A Proposed Coupling
     Framework of Biological Invasions: Quantifying the Management
     Prioritization in Mealybugs Invasion. *Global Change Biology*,
     30(11), e17583. <https://doi.org/10.1111/gcb.17583>
@@ -803,7 +845,7 @@ OpenAlex).*
 3.  Franklin, J. (2023). Species distribution modelling supports the
     study of past, present and future biogeographies. *Journal of
     Biogeography*, 50(9), 1533–1545. <https://doi.org/10.1111/jbi.14617>
-4.  Kokkoris, I., Kougioumoutzis, K., Charalampopoulos, I., et
+4.  Kokkoris, I.P., Kougioumoutzis, K., Charalampopoulos, I., et
     al. (2023). Conservation Responsibility for Priority Habitats under
     Future Climate Conditions: A Case Study on Juniperus drupacea
     Forests in Greece. *Land*, 12(11), 1976.
@@ -854,7 +896,7 @@ OpenAlex).*
 1.  Chen, W., Jing, C., Xu, L., et al. (2022). Spatial Potential of
     Recreational Services in Western Hubei Region in Light of the
     “All-for-One Tourism” Development—A Machine Learning Approach Based
-    on Ensemble Model. *Landscape Architecture Frontiers*, 10(5), 8.
+    on Ensemble Model. *Landscape Architecture Frontiers*, 10(5), 8–31.
     <https://doi.org/10.15302/j-laf-1-020073>
 2.  Rose, M.B., Velazco, S.J.E., Regan, H.M., et al. (2022). Rarity,
     geography, and plant exposure to global change in the California
