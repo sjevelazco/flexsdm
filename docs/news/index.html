@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">flexsdm</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.4.2</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.4.3</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -54,8 +54,11 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="development version" id="flexsdm-development-version">flexsdm (development version)<a class="anchor" aria-label="anchor" href="#flexsdm-development-version"></a></h2>
-<ul><li><p><code><a href="../reference/sdm_predict.html">sdm_predict()</a></code> has a new argument <code>n_cores</code> to predict models in parallel, which reduces computation time for large scales and high resolution. It uses the parallelization packages already required by flexsdm and returns the same predictions as the sequential process. Default <code>n_cores = 1</code>.</p></li>
+<h2 class="pkg-version" data-toc-text="1.4.3" id="flexsdm-143">flexsdm 1.4.3<a class="anchor" aria-label="anchor" href="#flexsdm-143"></a></h2>
+<ul><li><p>Fixed <code><a href="../reference/sdm_predict.html">sdm_predict()</a></code>, <code><a href="../reference/map_env_dist.html">map_env_dist()</a></code> and <code><a href="../reference/extra_eval.html">extra_eval()</a></code> truncating fractional values when the first raster layer was integer, which could return maps of all zeros (<a href="https://github.com/sjevelazco/flexsdm/issues/452" class="external-link">#452</a>, <a href="https://github.com/sjevelazco/flexsdm/issues/485" class="external-link">#485</a>).</p></li>
+<li><p>Fixed <code><a href="../reference/sdm_predict.html">sdm_predict()</a></code> applying the wrong cutoffs in the <code>meanthr</code> ensemble, where the first model’s prediction was reused for every cutoff (<a href="https://github.com/sjevelazco/flexsdm/issues/486" class="external-link">#486</a>).</p></li>
+<li><p>Fixed <code><a href="../reference/sdm_predict.html">sdm_predict()</a></code> swapping thresholds between ensemble methods when they were not requested in alphabetical order (<a href="https://github.com/sjevelazco/flexsdm/issues/487" class="external-link">#487</a>).</p></li>
+<li><p><code><a href="../reference/sdm_predict.html">sdm_predict()</a></code> has a new argument <code>n_cores</code> to predict models in parallel, which reduces computation time for large scales and high resolution. It uses the parallelization packages already required by flexsdm and returns the same predictions as the sequential process. Default <code>n_cores = 1</code>.</p></li>
 <li><p>Fixed a bug in <code><a href="../reference/sdm_predict.html">sdm_predict()</a></code> whereby, in models with two or more categorical predictors, only the last one was checked for levels not used in model fitting, causing prediction to fail. Prediction of <code><a href="../reference/fit_svm.html">fit_svm()</a></code> and <code><a href="../reference/tune_svm.html">tune_svm()</a></code> models with two or more categorical predictors was also fixed.</p></li>
 </ul></div>
     <div class="section level2">

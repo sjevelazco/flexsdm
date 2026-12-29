@@ -130,7 +130,22 @@ outs
 
 # \donttest{
 require(dplyr)
+#> Loading required package: dplyr
+#> 
+#> Attaching package: ‘dplyr’
+#> The following objects are masked from ‘package:stats’:
+#> 
+#>     filter, lag
+#> The following objects are masked from ‘package:base’:
+#> 
+#>     intersect, setdiff, setequal, union
 require(terra)
+#> Loading required package: terra
+#> 
+#> Attaching package: ‘terra’
+#> The following objects are masked from ‘package:testthat’:
+#> 
+#>     compare, describe
 require(ggplot2)
 #> Loading required package: ggplot2
 
@@ -181,7 +196,7 @@ out_pa <- outs_1 %>%
   apply(., 2, function(x) sum(x, na.rm = TRUE))
 out_pa
 #>  .out_bxpt  .out_jack   .out_svm    .out_rf .out_rfout 
-#>         19          0         12         12         12 
+#>         19          0         12         11         12 
 
 # How many outliers were detected by the sum of different methods?
 outs_1 %>%
@@ -191,8 +206,8 @@ outs_1 %>%
 #> # Groups:   .out_sum [5]
 #>   .out_sum     n
 #>      <dbl> <int>
-#> 1        0   900
-#> 2        1    37
+#> 1        0   901
+#> 2        1    36
 #> 3        2     6
 #> 4        3     2
 #> 5       NA    55
@@ -251,7 +266,7 @@ bind_rows(out_p, out_pa)
 #>   .out_bxpt .out_jack .out_svm .out_rf .out_rfout
 #>       <dbl>     <dbl>    <dbl>   <dbl>      <dbl>
 #> 1        19         0        0       0         12
-#> 2        19         0       12      12         12
+#> 2        19         0       12      11         12
 # Because the second case only were used presences, outliers methods
 # based in Random Forest (.out_rf) and Support Vector Machines (.out_svm)
 # were not performed.
