@@ -187,8 +187,11 @@ map_env_dist <- function(
   }
   if (any("SpatRaster" == class(projection_data))) {
     projection_data <- projection_data[[v0]]
-    extraraster <- projection_data[[which(!is.factor(projection_data))[1]]]
-    extraraster[!is.na(extraraster)] <- 0
+    # An integer predictor would truncate fractional values on assignment.
+    base <- projection_data[[which(!is.factor(projection_data))[1]]]
+    extraraster <- terra::rast(base)
+    terra::values(extraraster) <-
+      ifelse(is.na(terra::values(base, mat = FALSE)), NA_real_, 0)
   } else {
     projection_data <- projection_data[v0]
   }

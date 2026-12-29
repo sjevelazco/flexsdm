@@ -1,4 +1,10 @@
-# flexsdm (development version)
+# flexsdm 1.4.3
+
+- Fixed `sdm_predict()`, `map_env_dist()` and `extra_eval()` truncating fractional values when the first raster layer was integer, which could return maps of all zeros (#452, #485).
+
+- Fixed `sdm_predict()` applying the wrong cutoffs in the `meanthr` ensemble, where the first model's prediction was reused for every cutoff (#486).
+
+- Fixed `sdm_predict()` swapping thresholds between ensemble methods when they were not requested in alphabetical order (#487).
 
 - `sdm_predict()` has a new argument `n_cores` to predict models in parallel, which reduces computation time for large scales and high resolution. It uses the parallelization packages already required by flexsdm and returns the same predictions as the sequential process. Default `n_cores = 1`.
 
