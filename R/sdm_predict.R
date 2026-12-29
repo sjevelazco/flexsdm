@@ -738,7 +738,8 @@ sdm_predict <-
         ensembles[["performance"]],
         ensembles[["performance"]]$model
       )
-      models <- lapply(models, function(x) {
+      # split() sorts the methods, but thresholds are applied in prediction order.
+      models <- lapply(models[names(model_c)], function(x) {
         x <- list(x)
         names(x) <- "performance"
         x
